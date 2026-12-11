@@ -1,0 +1,1 @@
+Cara, o problema não é a IA, é a reunião. A gente fica três semanas discutindo qual ferramenta usar e ninguém pergunta quem vai mexer nisso depois. Na real, eu já vi projeto morrer por causa de aprovação, não de código. Escolhe um processo chato, mede o antes, e só então automatiza.

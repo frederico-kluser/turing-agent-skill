@@ -1,0 +1,41 @@
+{
+  "baseline": {
+    "tier1": 0.0,
+    "tier2": 0.1,
+    "chatbot_artifacts": 0.0,
+    "negative_parallelism": 0.0,
+    "staging": 0.0,
+    "gerund_chains": 0.3,
+    "cv": 0.6,
+    "burstiness": -0.27,
+    "comas": 6.9,
+    "travessoes": 0.2,
+    "textos_no_gate_cv": "4/10"
+  },
+  "campeao": {
+    "tier1": 0.0,
+    "tier2": 0.0,
+    "chatbot_artifacts": 0.0,
+    "negative_parallelism": 0.0,
+    "staging": 0.0,
+    "gerund_chains": 0.1,
+    "cv": 0.28,
+    "burstiness": -0.58,
+    "comas": 2.8,
+    "travessoes": 0.0,
+    "textos_no_gate_cv": "0/10"
+  },
+  "humano": {
+    "tier1": 0.0,
+    "tier2": 0.0,
+    "chatbot_artifacts": 0.0,
+    "negative_parallelism": 0.0,
+    "staging": 0.0,
+    "gerund_chains": 0.1,
+    "cv": 0.5,
+    "burstiness": -0.34,
+    "comas": 5.2,
+    "travessoes": 0.8,
+    "textos_no_gate_cv": "2/10"
+  }
+}

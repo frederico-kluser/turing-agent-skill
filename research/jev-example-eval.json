@@ -1,0 +1,486 @@
+{
+  "format": "jev-config@1",
+  "mode": "eval",
+  "theme": "Triagem de tickets de suporte",
+  "language": "pt-BR",
+  "spec": {
+    "label": "original",
+    "questions": {
+      "team": {
+        "type": "choice",
+        "instructions": "Qual time deve assumir o ticket descrito em `ticket`?",
+        "criteria": {
+          "pagamentos": "Cobrança, pagamento recusado, checkout, boleto, Pix, estorno ou reembolso",
+          "frontend": "Tela, layout, página em branco, botão que não responde ou erro visual SEM falha de pagamento",
+          "conta": "Login, senha, cadastro, e-mail de confirmação, permissões ou exclusão de conta",
+          "outro": "Nenhum dos times acima: dúvida comercial, elogio, sugestão genérica"
+        }
+      },
+      "is_bug": {
+        "type": "noul",
+        "instructions": "O cliente relata um defeito de software (algo do produto quebrado ou funcionando errado)?",
+        "criteria": {
+          "true": "Descreve comportamento quebrado ou inesperado do produto",
+          "false": "Faz uma pergunta, um pedido de funcionalidade, um elogio ou um comentário"
+        }
+      },
+      "urgency": {
+        "type": "score",
+        "instructions": "Qual a urgência do ticket?",
+        "criteria": [
+          "Pode esperar a próxima versão: dúvida, sugestão ou incômodo pequeno",
+          "Deve ser tratado nesta semana: atrapalha, mas há contorno",
+          "Bloqueia vendas ou o uso do produto agora"
+        ]
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "t01",
+      "state": {
+        "ticket": "Cliquei em Pagar e o cartão foi recusado três vezes, mas o banco diz que está tudo liberado. Estamos perdendo vendas."
+      },
+      "expected": {
+        "team": "pagamentos",
+        "is_bug": true,
+        "urgency": 2
+      }
+    },
+    {
+      "id": "t02",
+      "state": {
+        "ticket": "O checkout trava no último passo e ninguém consegue finalizar compra desde as 9h."
+      },
+      "expected": {
+        "team": "pagamentos",
+        "is_bug": true,
+        "urgency": 2
+      }
+    },
+    {
+      "id": "t03",
+      "state": {
+        "ticket": "Fui cobrado duas vezes pela mesma assinatura este mês. Quero o estorno de uma das cobranças."
+      },
+      "expected": {
+        "team": "pagamentos",
+        "is_bug": true,
+        "urgency": 1
+      }
+    },
+    {
+      "id": "t04",
+      "state": {
+        "ticket": "O boleto gerado vem com a data de vencimento de ontem, aí o banco não aceita pagar."
+      },
+      "expected": {
+        "team": "pagamentos",
+        "is_bug": true,
+        "urgency": 1
+      }
+    },
+    {
+      "id": "t05",
+      "state": {
+        "ticket": "O QR code do Pix não aparece na tela de pagamento, só um quadrado cinza."
+      },
+      "expected": {
+        "team": "pagamentos",
+        "is_bug": true,
+        "urgency": 2
+      }
+    },
+    {
+      "id": "t06",
+      "state": {
+        "ticket": "Vocês aceitam pagamento parcelado em 12 vezes no cartão para o plano anual?"
+      },
+      "expected": {
+        "team": "pagamentos",
+        "is_bug": false,
+        "urgency": 0
+      }
+    },
+    {
+      "id": "t07",
+      "state": {
+        "ticket": "Gostaria de trocar a forma de pagamento da minha assinatura de cartão para boleto a partir do mês que vem."
+      },
+      "expected": {
+        "team": "pagamentos",
+        "is_bug": false,
+        "urgency": 0
+      }
+    },
+    {
+      "id": "t08",
+      "state": {
+        "ticket": "Cancelei o pedido há 15 dias e o reembolso ainda não caiu. Quando vão devolver o dinheiro?"
+      },
+      "expected": {
+        "team": "pagamentos",
+        "is_bug": false,
+        "urgency": 1
+      }
+    },
+    {
+      "id": "t09",
+      "state": {
+        "ticket": "A nota fiscal da última cobrança saiu com o CNPJ errado da empresa, precisamos corrigir para o fechamento."
+      },
+      "expected": {
+        "team": "pagamentos",
+        "is_bug": true,
+        "urgency": 1
+      }
+    },
+    {
+      "id": "t10",
+      "state": {
+        "ticket": "O cupom de desconto é aceito no carrinho, mas o valor cobrado no cartão veio cheio."
+      },
+      "expected": {
+        "team": "pagamentos",
+        "is_bug": true,
+        "urgency": 1
+      }
+    },
+    {
+      "id": "t11",
+      "state": {
+        "ticket": "Quando tento pagar com cartão internacional aparece \"erro 500\" e a compra não conclui."
+      },
+      "expected": {
+        "team": "pagamentos",
+        "is_bug": true,
+        "urgency": 2
+      }
+    },
+    {
+      "id": "t12",
+      "state": {
+        "ticket": "Existe desconto para ONG ou instituição de ensino no plano pago?"
+      },
+      "expected": {
+        "team": "outro",
+        "is_bug": false,
+        "urgency": 0
+      }
+    },
+    {
+      "id": "t13",
+      "state": {
+        "ticket": "A página inicial abre toda desalinhada no celular, os botões ficam por cima do texto."
+      },
+      "expected": {
+        "team": "frontend",
+        "is_bug": true,
+        "urgency": 1
+      }
+    },
+    {
+      "id": "t14",
+      "state": {
+        "ticket": "O botão \"Salvar rascunho\" não faz nada quando clico, nenhuma mensagem aparece."
+      },
+      "expected": {
+        "team": "frontend",
+        "is_bug": true,
+        "urgency": 1
+      }
+    },
+    {
+      "id": "t15",
+      "state": {
+        "ticket": "Depois da atualização de ontem o painel abre em branco no Safari. No Chrome funciona."
+      },
+      "expected": {
+        "team": "frontend",
+        "is_bug": true,
+        "urgency": 2
+      }
+    },
+    {
+      "id": "t16",
+      "state": {
+        "ticket": "O gráfico de vendas do dashboard não carrega, fica girando para sempre."
+      },
+      "expected": {
+        "team": "frontend",
+        "is_bug": true,
+        "urgency": 1
+      }
+    },
+    {
+      "id": "t17",
+      "state": {
+        "ticket": "Seria ótimo ter modo escuro no aplicativo, a tela branca cansa à noite."
+      },
+      "expected": {
+        "team": "frontend",
+        "is_bug": false,
+        "urgency": 0
+      }
+    },
+    {
+      "id": "t18",
+      "state": {
+        "ticket": "As imagens dos produtos aparecem cortadas na listagem da loja."
+      },
+      "expected": {
+        "team": "frontend",
+        "is_bug": true,
+        "urgency": 1
+      }
+    },
+    {
+      "id": "t19",
+      "state": {
+        "ticket": "O menu lateral some quando eu dou zoom de 125% no navegador."
+      },
+      "expected": {
+        "team": "frontend",
+        "is_bug": true,
+        "urgency": 0
+      }
+    },
+    {
+      "id": "t20",
+      "state": {
+        "ticket": "Dá para mudar a ordem das colunas na tabela de pedidos? Queria o status primeiro."
+      },
+      "expected": {
+        "team": "frontend",
+        "is_bug": false,
+        "urgency": 0
+      }
+    },
+    {
+      "id": "t21",
+      "state": {
+        "ticket": "O formulário de contato apaga tudo que eu digitei quando dá erro de validação."
+      },
+      "expected": {
+        "team": "frontend",
+        "is_bug": true,
+        "urgency": 1
+      }
+    },
+    {
+      "id": "t22",
+      "state": {
+        "ticket": "O texto dos botões está em inglês mesmo com o idioma configurado para português."
+      },
+      "expected": {
+        "team": "frontend",
+        "is_bug": true,
+        "urgency": 0
+      }
+    },
+    {
+      "id": "t23",
+      "state": {
+        "ticket": "Não consigo entrar: digito a senha certa e volta para a tela de login sem mensagem nenhuma. Toda a equipe está parada."
+      },
+      "expected": {
+        "team": "conta",
+        "is_bug": true,
+        "urgency": 2
+      }
+    },
+    {
+      "id": "t24",
+      "state": {
+        "ticket": "O e-mail de confirmação de cadastro nunca chega, já olhei o spam."
+      },
+      "expected": {
+        "team": "conta",
+        "is_bug": true,
+        "urgency": 1
+      }
+    },
+    {
+      "id": "t25",
+      "state": {
+        "ticket": "Esqueci minha senha. Como faço para redefinir?"
+      },
+      "expected": {
+        "team": "conta",
+        "is_bug": false,
+        "urgency": 0
+      }
+    },
+    {
+      "id": "t26",
+      "state": {
+        "ticket": "Preciso dar acesso de administrador para uma colega nova. Onde configuro permissões?"
+      },
+      "expected": {
+        "team": "conta",
+        "is_bug": false,
+        "urgency": 0
+      }
+    },
+    {
+      "id": "t27",
+      "state": {
+        "ticket": "Quero excluir minha conta e todos os meus dados, conforme a LGPD."
+      },
+      "expected": {
+        "team": "conta",
+        "is_bug": false,
+        "urgency": 1
+      }
+    },
+    {
+      "id": "t28",
+      "state": {
+        "ticket": "O link de redefinição de senha diz \"token inválido\" mesmo quando acabo de pedir."
+      },
+      "expected": {
+        "team": "conta",
+        "is_bug": true,
+        "urgency": 1
+      }
+    },
+    {
+      "id": "t29",
+      "state": {
+        "ticket": "Minha conta foi bloqueada depois de três tentativas e o desbloqueio automático não funciona."
+      },
+      "expected": {
+        "team": "conta",
+        "is_bug": true,
+        "urgency": 2
+      }
+    },
+    {
+      "id": "t30",
+      "state": {
+        "ticket": "Dá para trocar o e-mail de login da conta sem perder o histórico?"
+      },
+      "expected": {
+        "team": "conta",
+        "is_bug": false,
+        "urgency": 0
+      }
+    },
+    {
+      "id": "t31",
+      "state": {
+        "ticket": "A autenticação em dois fatores pede um código que nunca chega por SMS. Não consigo acessar nada."
+      },
+      "expected": {
+        "team": "conta",
+        "is_bug": true,
+        "urgency": 2
+      }
+    },
+    {
+      "id": "t32",
+      "state": {
+        "ticket": "Usuários convidados recebem erro de permissão ao abrir relatórios compartilhados com eles."
+      },
+      "expected": {
+        "team": "conta",
+        "is_bug": true,
+        "urgency": 1
+      }
+    },
+    {
+      "id": "t33",
+      "state": {
+        "ticket": "Parabéns pelo atendimento de ontem, a Joana resolveu tudo rapidinho!"
+      },
+      "expected": {
+        "team": "outro",
+        "is_bug": false,
+        "urgency": 0
+      }
+    },
+    {
+      "id": "t34",
+      "state": {
+        "ticket": "Vocês têm integração com o ERP que usamos aqui na empresa? Queria uma reunião comercial."
+      },
+      "expected": {
+        "team": "outro",
+        "is_bug": false,
+        "urgency": 0
+      }
+    },
+    {
+      "id": "t35",
+      "state": {
+        "ticket": "Qual o horário de funcionamento do suporte por telefone?"
+      },
+      "expected": {
+        "team": "outro",
+        "is_bug": false,
+        "urgency": 0
+      }
+    },
+    {
+      "id": "t36",
+      "state": {
+        "ticket": "Gostaria de sugerir um programa de indicação com desconto para quem traz clientes."
+      },
+      "expected": {
+        "team": "outro",
+        "is_bug": false,
+        "urgency": 0
+      }
+    },
+    {
+      "id": "t37",
+      "state": {
+        "ticket": "Vocês emitem certificado de treinamento para quem conclui os cursos da plataforma?"
+      },
+      "expected": {
+        "team": "outro",
+        "is_bug": false,
+        "urgency": 0
+      }
+    },
+    {
+      "id": "t38",
+      "state": {
+        "ticket": "O aplicativo fecha sozinho toda vez que abro a aba de relatórios no Android."
+      },
+      "expected": {
+        "team": "frontend",
+        "is_bug": true,
+        "urgency": 2
+      }
+    },
+    {
+      "id": "t39",
+      "state": {
+        "ticket": "A cobrança recorrente falhou e o sistema suspendeu minha loja, mas o cartão tem limite. A loja está fora do ar."
+      },
+      "expected": {
+        "team": "pagamentos",
+        "is_bug": true,
+        "urgency": 2
+      }
+    },
+    {
+      "id": "t40",
+      "state": {
+        "ticket": "Vocês pretendem abrir vagas de estágio este ano?"
+      },
+      "expected": {
+        "team": "outro",
+        "is_bug": false,
+        "urgency": 0
+      }
+    }
+  ],
+  "models": {
+    "decision": [
+      "typesafe/jev-1.13"
+    ]
+  },
+  "repeats": 1
+}

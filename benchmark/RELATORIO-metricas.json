@@ -1,0 +1,188 @@
+{
+  "metrica": "ia_pct = 100 * (1 - media(p_resolve + 0.5*p_parcial))",
+  "menor_melhor": true,
+  "ciclos": [
+    {
+      "versao": "v0",
+      "ia_pct": 61.0,
+      "criterios_pct": 43.33,
+      "judge_score": 35.0,
+      "ic95": [
+        44.0,
+        76.5
+      ],
+      "run": "cc2dfd63-daf7-472e-8089-c714eb39f032",
+      "delta_ia_pp": null,
+      "ganho_pp": null,
+      "delta_vs_baseline_pp": 0.0
+    },
+    {
+      "versao": "v1",
+      "ia_pct": 31.25,
+      "criterios_pct": 65.0,
+      "judge_score": 70.0,
+      "ic95": [
+        18.0,
+        44.25
+      ],
+      "run": "bb71b103-b4ef-43ff-bb54-549692cb89b3",
+      "delta_ia_pp": -29.75,
+      "ganho_pp": 29.75,
+      "delta_vs_baseline_pp": -29.75
+    },
+    {
+      "versao": "v2",
+      "ia_pct": 29.5,
+      "criterios_pct": 76.67,
+      "judge_score": 70.0,
+      "ic95": [
+        17.0,
+        41.75
+      ],
+      "run": "cdd0ab4a-5c3c-41e9-b2b1-7a1e7e43abca",
+      "delta_ia_pp": -1.75,
+      "ganho_pp": 1.75,
+      "delta_vs_baseline_pp": -31.5
+    },
+    {
+      "versao": "v3",
+      "ia_pct": 30.5,
+      "criterios_pct": 76.67,
+      "judge_score": 70.0,
+      "ic95": [
+        13.0,
+        49.75
+      ],
+      "run": "38941b44-49cd-4e05-82f4-0c8eebf79d29",
+      "delta_ia_pp": 1.0,
+      "ganho_pp": -1.0,
+      "delta_vs_baseline_pp": -30.5
+    },
+    {
+      "versao": "v4",
+      "ia_pct": 29.5,
+      "criterios_pct": 83.33,
+      "judge_score": 70.0,
+      "ic95": [
+        12.25,
+        48.0
+      ],
+      "run": "a18a2d72-3e58-4ec9-abb5-34827fb86784",
+      "delta_ia_pp": -1.0,
+      "ganho_pp": 1.0,
+      "delta_vs_baseline_pp": -31.5
+    },
+    {
+      "versao": "v4b",
+      "ia_pct": 26.75,
+      "criterios_pct": 83.33,
+      "judge_score": 75.0,
+      "ic95": [
+        9.25,
+        46.0
+      ],
+      "run": "f49ad8a5-4557-4820-922f-4663ebd5f99f",
+      "delta_ia_pp": -2.75,
+      "ganho_pp": 2.75,
+      "delta_vs_baseline_pp": -34.25
+    },
+    {
+      "versao": "v5",
+      "ia_pct": 20.75,
+      "criterios_pct": 83.33,
+      "judge_score": 80.0,
+      "ic95": [
+        8.75,
+        33.0
+      ],
+      "run": "38706fdb-852a-4dd7-9545-70bdf5b03c62",
+      "delta_ia_pp": -6.0,
+      "ganho_pp": 6.0,
+      "delta_vs_baseline_pp": -40.25
+    },
+    {
+      "versao": "v6",
+      "ia_pct": 13.75,
+      "criterios_pct": 96.67,
+      "judge_score": 90.0,
+      "ic95": [
+        4.5,
+        26.5
+      ],
+      "run": "d06bc0cf-30e5-4351-9fdd-0f9f9fc7cce3",
+      "delta_ia_pp": -7.0,
+      "ganho_pp": 7.0,
+      "delta_vs_baseline_pp": -47.25
+    },
+    {
+      "versao": "v7",
+      "ia_pct": 33.75,
+      "criterios_pct": 83.33,
+      "judge_score": 65.0,
+      "ic95": [
+        16.75,
+        52.0
+      ],
+      "run": "e4d4bd90-56ea-4cb8-b3c2-91347334585d",
+      "delta_ia_pp": 20.0,
+      "ganho_pp": -20.0,
+      "delta_vs_baseline_pp": -27.25
+    },
+    {
+      "versao": "v8",
+      "ia_pct": 27.75,
+      "criterios_pct": 86.67,
+      "judge_score": 75.0,
+      "ic95": [
+        13.5,
+        42.0
+      ],
+      "run": "83d322af-4a94-49f2-8c51-586e8dc03373",
+      "delta_ia_pp": -6.0,
+      "ganho_pp": 6.0,
+      "delta_vs_baseline_pp": -33.25
+    },
+    {
+      "versao": "v9",
+      "ia_pct": 12.75,
+      "criterios_pct": 95.0,
+      "judge_score": 90.0,
+      "ic95": [
+        4.5,
+        24.75
+      ],
+      "run": "c3163e59-2a73-43a2-a535-c450405f1180",
+      "delta_ia_pp": -15.0,
+      "ganho_pp": 15.0,
+      "delta_vs_baseline_pp": -48.25
+    },
+    {
+      "versao": "v10",
+      "ia_pct": 12.75,
+      "criterios_pct": 90.0,
+      "judge_score": 90.0,
+      "ic95": [
+        4.5,
+        24.75
+      ],
+      "run": "142ff33b-8a9f-49b8-abed-77c7f54a9732",
+      "delta_ia_pp": 0.0,
+      "ganho_pp": 0.0,
+      "delta_vs_baseline_pp": -48.25
+    },
+    {
+      "versao": "v10b",
+      "ia_pct": 16.75,
+      "criterios_pct": 93.33,
+      "judge_score": 85.0,
+      "ic95": [
+        4.75,
+        29.0
+      ],
+      "run": "6aba0426-b5ce-4936-be8c-2ab7254affac",
+      "delta_ia_pp": 4.0,
+      "ganho_pp": -4.0,
+      "delta_vs_baseline_pp": -44.25
+    }
+  ]
+}

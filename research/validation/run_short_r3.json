@@ -1,0 +1,133 @@
+{
+  "schema": "ptbr-linter/1.0",
+  "linter_version": "1.0.0",
+  "meta": {
+    "mode": "short",
+    "register": "R3",
+    "loose": false,
+    "target_words": 90,
+    "band": [
+      81,
+      99
+    ],
+    "mode_range": [
+      40,
+      140
+    ],
+    "words": 52,
+    "delta_pct": -42.22,
+    "within_band": false,
+    "sentences": 4,
+    "paragraphs": 1,
+    "cv_active": false
+  },
+  "metrics": {
+    "mean_sentence_words": 13,
+    "sd_sentence_words": 3.16,
+    "cv": 0.243,
+    "burstiness_b": -0.609,
+    "cv_band": [
+      0.5,
+      0.75
+    ],
+    "b_min": -0.35,
+    "mattr": 0.867,
+    "root_ttr": null,
+    "trigram_repeat": 0.0,
+    "punctuation": {
+      "virgulas": {
+        "count": 6,
+        "per_100w": 11.54
+      },
+      "pontos": {
+        "count": 4,
+        "per_100w": 7.69
+      },
+      "ponto_virgula": {
+        "count": 0,
+        "per_100w": 0.0
+      },
+      "dois_pontos": {
+        "count": 0,
+        "per_100w": 0.0
+      },
+      "travessoes": {
+        "count": 0,
+        "per_100w": 0.0
+      },
+      "exclamacoes": {
+        "count": 0,
+        "per_100w": 0.0
+      },
+      "interrogacoes": {
+        "count": 0,
+        "per_100w": 0.0
+      }
+    },
+    "tier1": 0,
+    "tier2": 0,
+    "tier3": 0,
+    "tier2_paragraphs": 0,
+    "transitions": {
+      "count": 0,
+      "per_100w": 0.0
+    },
+    "chatbot_artifacts": 0,
+    "negative_parallelism": 0,
+    "staging": 0,
+    "gerund_chains": 0,
+    "bold": 0,
+    "bullets": 0,
+    "numbered": 0,
+    "paragraphs": {
+      "n": 1,
+      "cv": 0.0,
+      "symmetric": false
+    },
+    "orthography": {
+      "til_cedilha_perdidos": {},
+      "safe27_usados": {},
+      "safe27_permitido": true,
+      "safe27_inconsistencia": {},
+      "pares33_censo": {},
+      "pares33_total": 0
+    }
+  },
+  "findings": [
+    {
+      "code": "SIZE_OUT_OF_BAND",
+      "span": "52 palavras (alvo 90, banda 81–99)",
+      "severity": "alta",
+      "suggestion": "Reescrever para a banda de ±10% antes de qualquer edição.",
+      "metric": "palavras",
+      "value": 52.0
+    },
+    {
+      "code": "SHORT_NO_CONTRAST",
+      "span": "nenhuma frase ≤ 8 palavras",
+      "severity": "media",
+      "suggestion": "Criar ao menos uma frase curta (contraste mínimo no modo short).",
+      "metric": "short_probe",
+      "value": 0.0
+    },
+    {
+      "code": "COMMA_DENSITY",
+      "span": "11.54 vírgulas/100p",
+      "severity": "media",
+      "suggestion": "Eliminar vírgulas que só segmentam respiração artificial.",
+      "metric": "virgulas_100p",
+      "value": 11.54
+    }
+  ],
+  "counts": {
+    "alta": 1,
+    "media": 2,
+    "baixa": 0
+  },
+  "gate": {
+    "active": false,
+    "pass": true,
+    "reasons": []
+  },
+  "edit_required": true
+}

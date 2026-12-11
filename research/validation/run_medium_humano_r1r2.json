@@ -1,0 +1,119 @@
+{
+  "schema": "ptbr-linter/1.0",
+  "linter_version": "1.0.0",
+  "meta": {
+    "mode": "medium",
+    "register": "R1",
+    "loose": false,
+    "target_words": 380,
+    "band": [
+      342,
+      418
+    ],
+    "mode_range": [
+      220,
+      550
+    ],
+    "words": 128,
+    "delta_pct": -66.32,
+    "within_band": false,
+    "sentences": 8,
+    "paragraphs": 1,
+    "cv_active": true
+  },
+  "metrics": {
+    "mean_sentence_words": 16,
+    "sd_sentence_words": 8.19,
+    "cv": 0.512,
+    "burstiness_b": -0.323,
+    "cv_band": [
+      0.5,
+      0.75
+    ],
+    "b_min": -0.35,
+    "mattr": 0.806,
+    "root_ttr": null,
+    "trigram_repeat": 0.0,
+    "punctuation": {
+      "virgulas": {
+        "count": 6,
+        "per_100w": 4.69
+      },
+      "pontos": {
+        "count": 8,
+        "per_100w": 6.25
+      },
+      "ponto_virgula": {
+        "count": 0,
+        "per_100w": 0.0
+      },
+      "dois_pontos": {
+        "count": 2,
+        "per_100w": 1.56
+      },
+      "travessoes": {
+        "count": 0,
+        "per_100w": 0.0
+      },
+      "exclamacoes": {
+        "count": 0,
+        "per_100w": 0.0
+      },
+      "interrogacoes": {
+        "count": 0,
+        "per_100w": 0.0
+      }
+    },
+    "tier1": 0,
+    "tier2": 0,
+    "tier3": 0,
+    "tier2_paragraphs": 0,
+    "transitions": {
+      "count": 0,
+      "per_100w": 0.0
+    },
+    "chatbot_artifacts": 0,
+    "negative_parallelism": 0,
+    "staging": 0,
+    "gerund_chains": 0,
+    "bold": 0,
+    "bullets": 0,
+    "numbered": 0,
+    "paragraphs": {
+      "n": 1,
+      "cv": 0.0,
+      "symmetric": false
+    },
+    "orthography": {
+      "til_cedilha_perdidos": {},
+      "safe27_usados": {},
+      "safe27_permitido": false,
+      "safe27_inconsistencia": {},
+      "pares33_censo": {},
+      "pares33_total": 0
+    }
+  },
+  "findings": [
+    {
+      "code": "SIZE_OUT_OF_BAND",
+      "span": "128 palavras (alvo 380, banda 342–418)",
+      "severity": "alta",
+      "suggestion": "Reescrever para a banda de ±10% antes de qualquer edição.",
+      "metric": "palavras",
+      "value": 128.0
+    }
+  ],
+  "counts": {
+    "alta": 1,
+    "media": 0,
+    "baixa": 0
+  },
+  "gate": {
+    "active": true,
+    "pass": false,
+    "reasons": [
+      "palavras 128 fora da banda ±10% de 380"
+    ]
+  },
+  "edit_required": true
+}

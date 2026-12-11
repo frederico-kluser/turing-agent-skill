@@ -1,0 +1,63 @@
+{
+  "format": "arena-config@1",
+  "mode": "variation",
+  "theme": "Triagem de tickets de suporte de um SaaS de faturamento",
+  "scenarioBrief": "Decisões fixas do nosso conjunto curado; nada é gerado por IA.",
+  "stages": 3,
+  "scenarios": [
+    {
+      "question": "O cliente diz: 'O boleto veio com vencimento de ontem e o banco não aceita pagar'. Qual time assume?",
+      "productContext": "SaaS de faturamento; times: pagamentos, frontend, conta, outro.",
+      "rubric": "- Identifica falha de cobrança/boleto\n- Escolhe o time pagamentos",
+      "reference": "Time pagamentos: é falha de emissão de boleto (cobrança), não de interface.",
+      "expected": "pagamentos",
+      "labelSet": ["pagamentos", "frontend", "conta", "outro"],
+      "maxTokens": 200
+    },
+    {
+      "question": "O cliente diz: 'A página de checkout fica em branco no Safari depois da atualização'. Qual time assume?",
+      "productContext": "SaaS de faturamento; times: pagamentos, frontend, conta, outro.",
+      "rubric": "- Identifica defeito visual/interface\n- Escolhe o time frontend",
+      "reference": "Time frontend: tela em branco em um navegador é defeito de interface.",
+      "expected": "frontend",
+      "labelSet": ["pagamentos", "frontend", "conta", "outro"],
+      "maxTokens": 200
+    },
+    {
+      "question": "O cliente diz: 'Não recebo o e-mail de redefinição de senha'. Qual time assume?",
+      "productContext": "SaaS de faturamento; times: pagamentos, frontend, conta, outro.",
+      "rubric": "- Identifica fluxo de conta/autenticação\n- Escolhe o time conta",
+      "reference": "Time conta: redefinição de senha é fluxo de autenticação.",
+      "expected": "conta",
+      "labelSet": ["pagamentos", "frontend", "conta", "outro"],
+      "maxTokens": 200
+    }
+  ],
+  "prompt": {
+    "text": "Você é um classificador de tickets. Responda apenas com o nome do time: pagamentos, frontend, conta ou outro."
+  },
+  "models": {
+    "datagen": "xiaomi/mimo-v2.6-pro",
+    "judges": ["google/gemini-3.8-flash", "meta/muse-spark-1.3"],
+    "reference": "z-ai/glm-5.3-flash",
+    "contestant": "xiaomi/mimo-v2.6-pro"
+  },
+  "effort": { "judge": "high", "datagen": "low" },
+  "variation": {
+    "optimize": false,
+    "manualVariants": [
+      {
+        "label": "A — rótulo puro",
+        "systemPrompt": "Você é um classificador de tickets. Responda apenas com o nome do time: pagamentos, frontend, conta ou outro."
+      },
+      {
+        "label": "B — rótulo + regra de desempate",
+        "systemPrompt": "Você é um classificador de tickets de um SaaS de faturamento. Times: pagamentos (cobrança, boleto, cartão, estorno), frontend (tela, layout, botão, erro visual), conta (login, senha, cadastro, permissões) e outro. Em dúvida entre pagamentos e frontend, escolha pelo que está QUEBRADO: valor/cobrança -> pagamentos; tela -> frontend. Responda apenas com o nome do time."
+      }
+    ]
+  },
+  "finalists": 0,
+  "duels": false,
+  "judging": { "reference": true, "passes": 1 },
+  "limits": { "maxOutputTokens": 300 }
+}

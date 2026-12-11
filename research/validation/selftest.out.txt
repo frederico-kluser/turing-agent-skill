@@ -1,0 +1,23 @@
+PASS  B(CV=0.25): got=-0.6000 want=-0.6000
+PASS  B(CV=0.422): got=-0.4065 want=-0.4060
+PASS  B(CV=0.65): got=-0.2121 want=-0.2120
+PASS  B(CV=0.241): got=-0.6116 want=-0.6110
+PASS  B(CV=0.637): got=-0.2217 want=-0.2220
+PASS  IA padrão: vírgulas inteiras: got=10.0000 want=10.0000
+PASS  IA padrão: vírgulas/100 recomputado (arred. 2 casas): got=9.0090 want=9.0100
+PASS  IA padrão: transições/100 recomputado (arred. 2 casas): got=4.5045 want=4.5000
+      -> IA padrão: 111 pal. / 5 frases = média 22.20 pal./frase
+PASS  IA padrão: média de frase: got=22.2000 want=22.2000
+PASS  Humano R1/R2: vírgulas inteiras: got=4.0000 want=4.0000
+PASS  Humano R1/R2: vírgulas/100 recomputado (arred. 2 casas): got=3.0534 want=3.0500
+PASS  Humano R1/R2: transições/100 recomputado (arred. 2 casas): got=0.0000 want=0.0000
+      -> Humano R1/R2: 131 pal. / 8 frases = média 16.38 pal./frase
+PASS  Humano R1/R2: média de frase: got=16.3750 want=16.3800
+PASS  Humano R3: vírgulas inteiras: got=2.0000 want=2.0000
+PASS  Humano R3: vírgulas/100 recomputado (arred. 2 casas): got=2.8169 want=2.8200
+PASS  Humano R3: transições/100 recomputado (arred. 2 casas): got=0.0000 want=0.0000
+      -> Humano R3: 71 pal. / 4 frases = média 17.75 pal./frase
+PASS  Humano R3: média de frase: got=17.7500 want=17.7500
+PASS  short: 4 frases < 8 -> portão de CV corretamente desativado
+
+RESULTADO: TODOS OS TESTES PASSARAM

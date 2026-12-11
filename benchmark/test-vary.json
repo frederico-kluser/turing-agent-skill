@@ -1,0 +1,37 @@
+{
+  "format": "arena-config@1",
+  "mode": "variation",
+  "theme": "Escrita human-like em português brasileiro",
+  "stages": 2,
+  "scenarios": [
+    {
+      "id": "email-recusa",
+      "question": "Escreva o e-mail de resposta a um convite de reunião que você não pode aceitar. Máximo 80 palavras.",
+      "productContext": "Você é uma pessoa real respondendo a um convite de trabalho.",
+      "rubric": "- O texto cumpre o pedido (recusa clara, sem rodeio).\n- O texto tem ritmo variado (frases curtas e longas).\n- O texto usa detalhe concreto em vez de generalidade.\n- O texto não usa clichês de IA.\n- O texto não fecha com moral ou conclusão redonda.\n- O texto soa escrito por uma pessoa específica.",
+      "reference": "Oi, Marina. Terça às 9 não rola pra mim — estou com a revisão do contrato até o meio-dia. Consigo na quinta, mesmo horário, se ainda der. Se for urgente, me manda o resumo por mensagem que eu respondo antes.",
+      "maxTokens": 220
+    },
+    {
+      "id": "post-linkedin",
+      "question": "Escreva um post curto de LinkedIn contando o que você aprendeu ao refatorar um sistema legado. Entre 90 e 130 palavras.",
+      "productContext": "Você é uma pessoa desenvolvedora contando uma experiência real.",
+      "rubric": "- O texto cumpre o pedido (post curto, aprendizado concreto).\n- O texto tem ritmo variado (frases curtas e longas).\n- O texto usa detalhe concreto em vez de generalidade.\n- O texto não usa clichês de IA.\n- O texto não fecha com moral ou conclusão redonda.\n- O texto soa escrito por uma pessoa específica.",
+      "reference": "Passei três semanas refatorando um sistema que ninguém queria tocar. O código tinha 14 anos, dois bancos e um comentário que dizia \"não mexe aqui\".\n\nO que aprendi: o problema não era o código velho. Era ninguém saber por que ele estava daquele jeito. A gente documentou as decisões antes de mexer em qualquer linha — e metade dos \"gambiarras\" tinha motivo.\n\nNo fim, apagamos 8 mil linhas. Não fiquei mais inteligente, fiquei mais humilde.",
+      "maxTokens": 300
+    }
+  ],
+  "prompt": {
+    "text": "Você é um assistente que escreve em português brasileiro. Responda ao pedido do usuário."
+  },
+  "effort": {"judge": "high", "datagen": "low"},
+  "finalists": 1,
+  "limits": {"maxOutputTokens": 320},
+  "models": {
+    "datagen": "xiaomi/mimo-v2.6-pro",
+    "judges": ["google/gemini-3.8-flash"],
+    "reference": "z-ai/glm-5.3-flash",
+    "contestant": "xiaomi/mimo-v2.6-pro"
+  },
+  "variation": {"optimize": true, "techniques": ["concise"]}
+}

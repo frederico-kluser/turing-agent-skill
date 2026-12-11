@@ -1,0 +1,9 @@
+Toda semana alguém me manda um projeto de IA que "travou na governança". Quando olho de perto, o modelo já estava pronto havia meses. O que faltava era uma resposta para uma pergunta chata: quem autoriza o quê, e com qual evidência.
+
+O caso mais comum é o classificador de crédito. O time de ciência de dados entrega 92% de acurácia. O jurídico pergunta como a decisão é explicada ao cliente que teve o limite negado. Ninguém sabe responder. O projeto para por seis meses enquanto alguém tenta reconstruir a linhagem dos dados.
+
+O erro está em tratar governança como etapa final. Ela é uma decisão de arquitetura: quais campos entram, quem assina, o que fica registrado. Se isso não estiver definido antes da primeira feature, o modelo vira uma caixa-preta que ninguém quer assinar embaixo.
+
+Na prática, três coisas resolvem a maior parte dos casos. Um dono nomeado por decisão automatizada. Um registro do que o modelo viu e do que ele não viu. E um teste de recusa: o sistema precisa saber dizer "não sei" sem quebrar o fluxo.
+
+Não é glamouroso. Mas é o que separa um piloto bonito de um sistema que a empresa aceita colocar em produção.

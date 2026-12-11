@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Benchmark: logs de execução e temporários (as runs e métricas ficam versionadas)
+benchmark/gateway.log
+benchmark/_t.txt
+benchmark/_lint_tmp.txt
+benchmark/*.pyc.tmp
+
+# Sistema
+.DS_Store
+Thumbs.db

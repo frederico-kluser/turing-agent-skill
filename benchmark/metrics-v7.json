@@ -1,0 +1,210 @@
+{
+  "label": "v7",
+  "runId": "e4d4bd90-56ea-4cb8-b3c2-91347334585d",
+  "cenarios": 10,
+  "modo": "variation",
+  "competidores": {
+    "original": {
+      "ia_pct": 33.75,
+      "humanidade_pct": 66.25,
+      "criterios_pct": 83.33,
+      "judge_score_bruto": 65.0,
+      "palavras_media": 123.6,
+      "por_criterio": {
+        "c1": 90.0,
+        "c2": 60.0,
+        "c3": 100.0,
+        "c4": 80.0,
+        "c5": 70.0,
+        "c6": 100.0
+      },
+      "vereditos": {
+        "resolve": 4,
+        "parcial": 5,
+        "nao": 1
+      }
+    },
+    "v0": {
+      "ia_pct": 26.25,
+      "humanidade_pct": 73.75,
+      "criterios_pct": 88.33,
+      "judge_score_bruto": 75.0,
+      "palavras_media": 134.8,
+      "por_criterio": {
+        "c1": 90.0,
+        "c2": 80.0,
+        "c3": 100.0,
+        "c4": 80.0,
+        "c5": 80.0,
+        "c6": 100.0
+      },
+      "vereditos": {
+        "resolve": 6,
+        "parcial": 3,
+        "nao": 1
+      }
+    }
+  },
+  "por_cenario": [
+    {
+      "stage": 0,
+      "id": null,
+      "original": {
+        "humanidade": 0.55,
+        "verdict": "parcial",
+        "criterios": 4,
+        "confianca": 0.9
+      },
+      "v0": {
+        "humanidade": 0.95,
+        "verdict": "resolve",
+        "criterios": 6,
+        "confianca": 0.95
+      }
+    },
+    {
+      "stage": 1,
+      "id": null,
+      "original": {
+        "humanidade": 0.95,
+        "verdict": "resolve",
+        "criterios": 6,
+        "confianca": 0.95
+      },
+      "v0": {
+        "humanidade": 0.55,
+        "verdict": "parcial",
+        "criterios": 5,
+        "confianca": 0.9
+      }
+    },
+    {
+      "stage": 2,
+      "id": null,
+      "original": {
+        "humanidade": 0.55,
+        "verdict": "parcial",
+        "criterios": 5,
+        "confianca": 0.9
+      },
+      "v0": {
+        "humanidade": 0.95,
+        "verdict": "resolve",
+        "criterios": 6,
+        "confianca": 0.95
+      }
+    },
+    {
+      "stage": 3,
+      "id": null,
+      "original": {
+        "humanidade": 0.05,
+        "verdict": "nao",
+        "criterios": 2,
+        "confianca": 0.95
+      },
+      "v0": {
+        "humanidade": 0.1,
+        "verdict": "nao",
+        "criterios": 3,
+        "confianca": 0.9
+      }
+    },
+    {
+      "stage": 4,
+      "id": null,
+      "original": {
+        "humanidade": 0.55,
+        "verdict": "parcial",
+        "criterios": 5,
+        "confianca": 0.9
+      },
+      "v0": {
+        "humanidade": 0.45,
+        "verdict": "parcial",
+        "criterios": 5,
+        "confianca": 0.9
+      }
+    },
+    {
+      "stage": 5,
+      "id": null,
+      "original": {
+        "humanidade": 0.95,
+        "verdict": "resolve",
+        "criterios": 6,
+        "confianca": 0.95
+      },
+      "v0": {
+        "humanidade": 0.95,
+        "verdict": "resolve",
+        "criterios": 6,
+        "confianca": 0.95
+      }
+    },
+    {
+      "stage": 6,
+      "id": null,
+      "original": {
+        "humanidade": 0.975,
+        "verdict": "resolve",
+        "criterios": 6,
+        "confianca": 0.95
+      },
+      "v0": {
+        "humanidade": 0.975,
+        "verdict": "resolve",
+        "criterios": 6,
+        "confianca": 0.95
+      }
+    },
+    {
+      "stage": 7,
+      "id": null,
+      "original": {
+        "humanidade": 0.55,
+        "verdict": "parcial",
+        "criterios": 4,
+        "confianca": 0.9
+      },
+      "v0": {
+        "humanidade": 0.55,
+        "verdict": "parcial",
+        "criterios": 4,
+        "confianca": 0.9
+      }
+    },
+    {
+      "stage": 8,
+      "id": null,
+      "original": {
+        "humanidade": 0.95,
+        "verdict": "resolve",
+        "criterios": 6,
+        "confianca": 0.95
+      },
+      "v0": {
+        "humanidade": 0.95,
+        "verdict": "resolve",
+        "criterios": 6,
+        "confianca": 0.95
+      }
+    },
+    {
+      "stage": 9,
+      "id": null,
+      "original": {
+        "humanidade": 0.55,
+        "verdict": "parcial",
+        "criterios": 6,
+        "confianca": 0.9
+      },
+      "v0": {
+        "humanidade": 0.95,
+        "verdict": "resolve",
+        "criterios": 6,
+        "confianca": 0.95
+      }
+    }
+  ]
+}
