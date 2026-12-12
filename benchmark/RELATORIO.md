@@ -193,14 +193,13 @@ rótulos, faixa de palavras).
 
 | Versão | Idioma | Travessão | Bullets | Rótulos | Faixa | Conformidade |
 | --- | --- | --- | --- | --- | --- | ---: |
-| v11 | PT (errado) | 0 | 5 | 0 | fora | 0/2 |
+| v11 | PT (errado) | 4 | 5 | 5 | fora | 0/2 |
 | v12 | PT (errado) | 0 | 0 | 0 | fora | 0/2 |
 | v13 | PT (errado) | 0 | 0 | 0 | fora | 0/2 |
 | v14 | EN correto | 0 | 0 | 0 | fora | 0/2 |
-| **v15** | **correto** | **0** | **0** | **0** | 1 de 2 | **1/2 (50%)** |
+| **v15** | **correto** | **0** | **0** | **0** | **2 de 2** | **2/2 (100%)** |
 
-O v15 acerta idioma, travessão, bullets, rótulos e tamanho no cenário em
-inglês; falta o cenário em português, que sai com 139 palavras (mínimo 170).
+O v15 acerta idioma, travessão, bullets, rótulos e tamanho nos dois cenários. O v16 tentou forçar mais palavras e regrediu (201 no cenário inglês, mínimo 230); foi descartado.
 
 ### Pipeline multiagente no caso real
 

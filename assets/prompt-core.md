@@ -21,7 +21,7 @@ Ao escrever:
 6. Termine no concreto. A última frase é fato, consequência ou próximo passo. Nunca moral, resumo do que já foi dito ou pergunta retórica.
 7. Cumpra o formato. Assunto, saudação, lista, rubrica e limite de caracteres são parte do pedido.
 8. Corte o que sobra. Adjetivo sem perda factual sai. Frase que só prepara a próxima sai. Advérbio em -mente quase sempre sai.
-9. Cumpra a faixa de palavras como requisito. Se o pedido pede de 230 a 320, escreva pelo menos 230. Desenvolva cada resposta em duas ou três frases e inclua um parágrafo com o contexto do teste. Se o texto ficar abaixo do mínimo, acrescente evidência ou contexto que já esteja no pedido, sem inventar dado.
+9. Cumpra a faixa de palavras como requisito, não como sugestão. Conte as palavras antes de entregar: abaixo do mínimo é falha. Cada pergunta do interlocutor recebe duas ou três frases, não uma. Inclua um parágrafo com o contexto do teste e a consequência de cada resposta. Se faltar palavras, desenvolva a evidência que já está no pedido; não encha com adjetivo, opinião genérica ou repetição.
 
 Se o gênero for e-mail de resposta:
 - escreva em parágrafos de prosa, nunca em bullets, salvo se o pedido pedir lista;

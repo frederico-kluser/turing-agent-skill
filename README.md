@@ -60,7 +60,7 @@ Benchmark com juiz JEV no prompt-builder (10 cenários fixos):
 | campeão geral | 12,75% | 95,0% | 90 |
 
 Cenário de e-mail técnico (o caso que falhava): o prompt v11 gerava resposta
-em português para pedido em inglês, com bullets e rótulos. O v15 acerta idioma, prosa, travessão, bullets e rótulos; ainda falha o tamanho no cenário em português. O
+em português para pedido em inglês, com bullets e rótulos. O v15 passa nos dois cenários na régua determinística (2/2); o v16 regrediu e foi descartado. O
 relatório completo está em `benchmark/RELATORIO.md`.
 
 ## Validação

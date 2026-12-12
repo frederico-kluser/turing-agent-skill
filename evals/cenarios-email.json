@@ -20,15 +20,15 @@
     "genero": "e-mail de resposta",
     "registro": "R1",
     "tamanho": "short",
-    "palavras_alvo": 200,
-    "question": "Responda o e-mail da Marina. Ela pediu três coisas: (1) confirmar se o prazo de migração continua 15 de março, (2) saber quem aprova o orçamento extra de R$ 12 mil, (3) receber o link do painel de incidentes. Ela também entendeu que o rollback já foi testado em produção, mas só foi testado em homologação. Corrija isso, explique o que falta e diga o próximo passo. Entre 170 e 240 palavras.",
+    "palavras_alvo": 155,
+    "question": "Responda o e-mail da Marina. Ela pediu três coisas: (1) confirmar se o prazo de migração continua 15 de março, (2) saber quem aprova o orçamento extra de R$ 12 mil, (3) receber o link do painel de incidentes. Ela também entendeu que o rollback já foi testado em produção, mas só foi testado em homologação. Corrija isso, explique o que falta e diga o próximo passo. Entre 120 e 190 palavras.",
     "productContext": "Você é o responsável técnico pela migração. A Marina é gerente de operações. O teste em homologação passou em 3 dos 4 cenários; o cenário de banco lento falhou e precisa de mais duas semanas. O orçamento extra de R$ 12 mil é aprovado pela diretora Carla. O painel de incidentes está em https://status.exemplo.com/incidentes.",
     "reference": "Marina,\n\nO prazo de 15 de março continua, com uma ressalva: o teste de rollback passou em homologação, não em produção. Foram 3 dos 4 cenários. O de banco lento falhou e pede mais duas semanas de ajuste.\n\nQuem aprova o orçamento extra de R$ 12 mil é a Carla, da diretoria. Se ela aprovar até sexta, o ajuste entra no mesmo ciclo e o prazo segue. Se não, a migração fica para 29 de março.\n\nO painel de incidentes está em https://status.exemplo.com/incidentes, com o histórico das últimas 48 horas.\n\nPróximo passo: eu envio o relatório do cenário que falhou para a Carla hoje, e você confirma com ela a reunião de sexta. Se o teste de produção não rodar até 10 de março, eu aviso até 11.\n\nFrederico",
     "maxTokens": 1200,
     "lang": "pt-BR",
     "faixa": [
-      170,
-      240
+      120,
+      190
     ]
   }
 ]
