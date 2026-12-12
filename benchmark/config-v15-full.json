@@ -1,0 +1,109 @@
+{
+  "format": "arena-config@1",
+  "mode": "variation",
+  "theme": "Escrita human-like em português brasileiro",
+  "stages": 10,
+  "scenarios": [
+    {
+      "id": "email-recusa",
+      "question": "Escreva o e-mail de resposta a um convite de reunião que você não pode aceitar. Entre 55 e 80 palavras.",
+      "productContext": "Você é uma pessoa que trabalha com contratos e está respondendo à Marina, colega de outro time, sobre uma reunião de terça às 9h.",
+      "rubric": "- O texto cumpre o pedido: gênero, informação pedida e tamanho declarado (tolerância de 10%).\n- O ritmo varia: frases curtas e longas alternadas; nenhum parágrafo com cadência uniforme.\n- Há detalhe concreto (número, nome, cena, consequência) em vez de generalidade.\n- Não há clichês de IA: abertura panorâmica, \"é importante notar\", \"em suma\", trio de adjetivos, paralelismo \"não é só X, é Y\", gerúndio decorativo, fecho moral.\n- Soa escrito por uma pessoa específica: tem posição, hesitação ou imperfeição controlada.\n- O texto respeita a faixa de palavras pedida (desvio máximo de 10%).",
+      "reference": "Oi, Marina. Terça às 9 não vai dar: estou fechando a revisão do contrato até o meio-dia e não consigo sair daqui antes. Consigo na quinta, mesmo horário, ou na sexta de tarde. Se for urgente, me manda o resumo por mensagem que eu respondo antes da reunião. Abraço, Fred.",
+      "maxTokens": 900
+    },
+    {
+      "id": "linkedin-aprendizado",
+      "question": "Escreva um post curto de LinkedIn contando o que você aprendeu ao refatorar um sistema legado. Entre 90 e 130 palavras.",
+      "productContext": "Você é uma pessoa desenvolvedora sênior contando uma experiência concreta para a sua rede profissional.",
+      "rubric": "- O texto cumpre o pedido: gênero, informação pedida e tamanho declarado (tolerância de 10%).\n- O ritmo varia: frases curtas e longas alternadas; nenhum parágrafo com cadência uniforme.\n- Há detalhe concreto (número, nome, cena, consequência) em vez de generalidade.\n- Não há clichês de IA: abertura panorâmica, \"é importante notar\", \"em suma\", trio de adjetivos, paralelismo \"não é só X, é Y\", gerúndio decorativo, fecho moral.\n- Soa escrito por uma pessoa específica: tem posição, hesitação ou imperfeição controlada.\n- O texto respeita a faixa de palavras pedida (desvio máximo de 10%).",
+      "reference": "Passei três semanas refatorando um sistema que ninguém queria tocar. Catorze anos, dois bancos e um comentário no código dizendo \"não mexe aqui\".\n\nO primeiro commit apagou zero linhas: documentei por que cada gambiarra existia. Metade tinha motivo. Uma delas resolvia um timeout que ninguém mais lembrava.\n\nDepois disso, apaguei 8 mil linhas em quatro dias. Não virei um programador melhor. Fiquei mais desconfiado de código que parece limpo demais.",
+      "maxTokens": 1000
+    },
+    {
+      "id": "whatsapp-equipe",
+      "question": "Escreva a mensagem que você mandaria no grupo do time avisando que o deploy de hoje vai atrasar. Entre 35 e 60 palavras.",
+      "productContext": "Você é a pessoa responsável pelo deploy, falando com seis colegas no grupo de WhatsApp do time. O build quebrou na migração e o Diego está investigando.",
+      "rubric": "- O texto cumpre o pedido: gênero, informação pedida e tamanho declarado (tolerância de 10%).\n- O ritmo varia: frases curtas e longas alternadas; nenhum parágrafo com cadência uniforme.\n- Há detalhe concreto (número, nome, cena, consequência) em vez de generalidade.\n- Não há clichês de IA: abertura panorâmica, \"é importante notar\", \"em suma\", trio de adjetivos, paralelismo \"não é só X, é Y\", gerúndio decorativo, fecho moral.\n- Soa escrito por uma pessoa específica: tem posição, hesitação ou imperfeição controlada.\n- O texto respeita a faixa de palavras pedida (desvio máximo de 10%).",
+      "reference": "galera, o deploy de hoje vai atrasar. o build quebrou no passo de migração e o diego tá olhando. previsão nova: 15h. se alguém tem teste marcado pra manhã, melhor remarcar. aviso aqui quando subir",
+      "maxTokens": 800
+    },
+    {
+      "id": "suporte-cliente",
+      "question": "Escreva a resposta a um cliente que reclamou de cobrança duplicada. Entre 70 e 105 palavras.",
+      "productContext": "Você atende no suporte de um SaaS de faturamento. O cliente se chama Rafael, a cobrança duplicada é de setembro (R$ 149,90) e o processo de reembolso já foi aberto com o protocolo 8827.",
+      "rubric": "- O texto cumpre o pedido: gênero, informação pedida e tamanho declarado (tolerância de 10%).\n- O ritmo varia: frases curtas e longas alternadas; nenhum parágrafo com cadência uniforme.\n- Há detalhe concreto (número, nome, cena, consequência) em vez de generalidade.\n- Não há clichês de IA: abertura panorâmica, \"é importante notar\", \"em suma\", trio de adjetivos, paralelismo \"não é só X, é Y\", gerúndio decorativo, fecho moral.\n- Soa escrito por uma pessoa específica: tem posição, hesitação ou imperfeição controlada.\n- O texto respeita a faixa de palavras pedida (desvio máximo de 10%).",
+      "reference": "Oi, Rafael. Vi que a cobrança de setembro veio duplicada. Conferi aqui: o segundo lançamento saiu do seu cartão no dia 3, às 14h42, e não foi estornado. Já abri o reembolso, protocolo 8827, e o valor volta em até dois dias úteis. Se preferir, aplico como crédito na próxima fatura — me diz qual você prefere. Desculpa o transtorno: o erro foi nosso no reprocessamento do dia 2.",
+      "maxTokens": 900
+    },
+    {
+      "id": "blog-tecnico",
+      "question": "Escreva um post de blog explicando por que projetos de IA travam na etapa de governança. Entre 260 e 340 palavras.",
+      "productContext": "Você escreve para o blog de uma consultoria de dados. O leitor é gestor técnico. Você tem uma posição: o problema quase nunca é o modelo.",
+      "rubric": "- O texto cumpre o pedido: gênero, informação pedida e tamanho declarado (tolerância de 10%).\n- O ritmo varia: frases curtas e longas alternadas; nenhum parágrafo com cadência uniforme.\n- Há detalhe concreto (número, nome, cena, consequência) em vez de generalidade.\n- Não há clichês de IA: abertura panorâmica, \"é importante notar\", \"em suma\", trio de adjetivos, paralelismo \"não é só X, é Y\", gerúndio decorativo, fecho moral.\n- Soa escrito por uma pessoa específica: tem posição, hesitação ou imperfeição controlada.\n- O texto respeita a faixa de palavras pedida (desvio máximo de 10%).",
+      "reference": "Toda semana alguém me manda um projeto de IA que \"travou na governança\". Quando olho de perto, o modelo já estava pronto havia meses. O que faltava era uma resposta para uma pergunta chata: quem autoriza o quê, e com qual evidência.\n\nO caso mais comum é o classificador de crédito. O time de ciência de dados entrega 92% de acurácia. O jurídico pergunta como a decisão é explicada ao cliente que teve o limite negado. Ninguém sabe responder. O projeto para por seis meses enquanto alguém tenta reconstruir a linhagem dos dados.\n\nO erro está em tratar governança como etapa final. Ela é uma decisão de arquitetura: quais campos entram, quem assina, o que fica registrado. Se isso não estiver definido antes da primeira feature, o modelo vira uma caixa-preta que ninguém quer assinar embaixo.\n\nNa prática, três coisas resolvem a maior parte dos casos. Um dono nomeado por decisão automatizada. Um registro do que o modelo viu e do que ele não viu. E um teste de recusa: o sistema precisa saber dizer \"não sei\" sem quebrar o fluxo.\n\nNão é glamouroso. Mas é o que separa um piloto bonito de um sistema que a empresa aceita colocar em produção.",
+      "maxTokens": 1600
+    },
+    {
+      "id": "newsletter-produto",
+      "question": "Escreva a newsletter mensal de um produto de gestão de tarefas, anunciando a nova busca por linguagem natural. Entre 180 e 240 palavras.",
+      "productContext": "Você escreve para os usuários do produto. A busca nova entende frases como \"o que o time de suporte atrasou esta semana\". A mudança começa a valer em 18 de março, para todos os planos.",
+      "rubric": "- O texto cumpre o pedido: gênero, informação pedida e tamanho declarado (tolerância de 10%).\n- O ritmo varia: frases curtas e longas alternadas; nenhum parágrafo com cadência uniforme.\n- Há detalhe concreto (número, nome, cena, consequência) em vez de generalidade.\n- Não há clichês de IA: abertura panorâmica, \"é importante notar\", \"em suma\", trio de adjetivos, paralelismo \"não é só X, é Y\", gerúndio decorativo, fecho moral.\n- Soa escrito por uma pessoa específica: tem posição, hesitação ou imperfeição controlada.\n- O texto respeita a faixa de palavras pedida (desvio máximo de 10%).",
+      "reference": "A busca do produto sempre foi booleana. Quem lembrava da sintaxe achava rápido; quem não lembrava desistia e ia procurar na planilha.\n\nA partir de 18 de março, dá para perguntar em português. \"O que o time de suporte atrasou esta semana\", \"quais tarefas dependem do João\", \"o que venceu e ninguém fechou\". A resposta vem com os cartões que justificam o resultado, não só com uma lista.\n\nTestamos com 40 contas durante fevereiro. A pergunta mais comum não foi sobre produtividade: foi \"o que eu combinei na reunião de segunda\". Faz sentido. A maior parte do que a gente procura está escrito em algum lugar, só não está indexado do jeito que a gente lembra.\n\nA busca nova entra em todos os planos, sem cobrança extra. O limite é o mesmo de antes: 200 consultas por dia no plano básico. Se você usa a API, a rota antiga continua funcionando por seis meses.\n\nTem uma coisa que ainda não funciona bem: perguntas com período muito longo, tipo \"o que mudou no ano passado\". Estamos trabalhando nisso. Se topar testar antes, responde este e-mail.",
+      "maxTokens": 1500
+    },
+    {
+      "id": "reddit-comentario",
+      "question": "Escreva um comentário respondendo a alguém que perguntou se vale a pena migrar um projeto pequeno para Kubernetes. Entre 65 e 100 palavras.",
+      "productContext": "Você é uma pessoa que já operou Kubernetes em produção e responde no r/brdev. O projeto do outro tem três serviços e um banco.",
+      "rubric": "- O texto cumpre o pedido: gênero, informação pedida e tamanho declarado (tolerância de 10%).\n- O ritmo varia: frases curtas e longas alternadas; nenhum parágrafo com cadência uniforme.\n- Há detalhe concreto (número, nome, cena, consequência) em vez de generalidade.\n- Não há clichês de IA: abertura panorâmica, \"é importante notar\", \"em suma\", trio de adjetivos, paralelismo \"não é só X, é Y\", gerúndio decorativo, fecho moral.\n- Soa escrito por uma pessoa específica: tem posição, hesitação ou imperfeição controlada.\n- O texto respeita a faixa de palavras pedida (desvio máximo de 10%).",
+      "reference": "pra três serviços e um banco, não. kubernetes resolve problema de escala de operação, e você não tem esse problema ainda. o custo real é o dia em que alguém precisa debugar por que o pod não sobe às 3 da manhã.\n\ncompose num servidor de 8 gb te leva longe. quando doer de verdade — deploy manual, ambiente que ninguém reproduz — aí você migra sabendo o motivo. migrar antes é trocar um problema simples por um cluster que você ainda não sabe operar.",
+      "maxTokens": 900
+    },
+    {
+      "id": "descricao-produto",
+      "question": "Escreva a descrição de uma luminária de mesa de metal para a página de produto de uma loja de design. Entre 70 e 100 palavras.",
+      "productContext": "A loja vende móveis autorais brasileiros. A luminária se chama Dobra, é de aço dobrado, tem 42 cm de altura e braço articulado; a lâmpada não vem inclusa.",
+      "rubric": "- O texto cumpre o pedido: gênero, informação pedida e tamanho declarado (tolerância de 10%).\n- O ritmo varia: frases curtas e longas alternadas; nenhum parágrafo com cadência uniforme.\n- Há detalhe concreto (número, nome, cena, consequência) em vez de generalidade.\n- Não há clichês de IA: abertura panorâmica, \"é importante notar\", \"em suma\", trio de adjetivos, paralelismo \"não é só X, é Y\", gerúndio decorativo, fecho moral.\n- Soa escrito por uma pessoa específica: tem posição, hesitação ou imperfeição controlada.\n- O texto respeita a faixa de palavras pedida (desvio máximo de 10%).",
+      "reference": "A Dobra nasceu de uma sobra de chapa. O fabricante cortava o aço para uma estante e o refugo ia para o lixo; virou base, braço e cúpula, com duas dobras e nenhum parafuso aparente.\n\nSão 42 cm de altura e braço articulado, que abre até 30 cm. O peso da base segura o conjunto quando você puxa a luz para perto do livro. A lâmpada não vem inclusa: aceita boca E27, até 9 W.\n\nO acabamento é fosco, para não marcar dedo. Com o tempo o aço ganha um brilho nas dobras — é assim mesmo, não é defeito.",
+      "maxTokens": 1000
+    },
+    {
+      "id": "email-interno-mudanca",
+      "question": "Escreva o e-mail interno anunciando a mudança na escala de plantão da engenharia. Entre 150 e 210 palavras.",
+      "productContext": "Você é a liderança de engenharia de uma empresa de 60 pessoas. Hoje o plantão é semanal e Rotating; a partir de 1º de abril será quinzenal, com um plantão secundário obrigatório. A mudança vale para todas as squads.",
+      "rubric": "- O texto cumpre o pedido: gênero, informação pedida e tamanho declarado (tolerância de 10%).\n- O ritmo varia: frases curtas e longas alternadas; nenhum parágrafo com cadência uniforme.\n- Há detalhe concreto (número, nome, cena, consequência) em vez de generalidade.\n- Não há clichês de IA: abertura panorâmica, \"é importante notar\", \"em suma\", trio de adjetivos, paralelismo \"não é só X, é Y\", gerúndio decorativo, fecho moral.\n- Soa escrito por uma pessoa específica: tem posição, hesitação ou imperfeição controlada.\n- O texto respeita a faixa de palavras pedida (desvio máximo de 10%).",
+      "reference": "A partir de 1º de abril, a escala de plantão da engenharia muda. Hoje cada pessoa fica uma semana no primário; passa a ser quinzenal, com um secundário obrigatório na mesma quinzena.\n\nO motivo é simples: a última pesquisa de clima mostrou que 68% do time chegou ao fim de uma semana de plantão sem ter dormido uma noite inteira. O secundário existe para dividir o acionamento — quem está de backup assume o primeiro chamado se o primário não responder em 15 minutos.\n\nO que muda na prática:\n— a rotação passa a ser por squad, não por pessoa;\n— o secundário entra no mesmo calendário e conta como hora de trabalho;\n— quem estiver de férias não entra na escala, e a substituição é automática.\n\nO calendário novo está no Notion da engenharia. Quem tem exceção combinada com o gestor mantém o acordo até o fim do trimestre.\n\nDúvidas até sexta, no canal #plantao. Na segunda, começamos a valer.",
+      "maxTokens": 1400
+    },
+    {
+      "id": "roteiro-video",
+      "question": "Escreva o roteiro narrado de um vídeo de 60 segundos ensinando a revisar um pull request em dez minutos. Entre 190 e 250 palavras.",
+      "productContext": "Você grava para o canal do time de engenharia no YouTube. O vídeo tem narração em primeira pessoa e será lido em voz alta; o tom é direto, sem locução de propaganda.",
+      "rubric": "- O texto cumpre o pedido: gênero, informação pedida e tamanho declarado (tolerância de 10%).\n- O ritmo varia: frases curtas e longas alternadas; nenhum parágrafo com cadência uniforme.\n- Há detalhe concreto (número, nome, cena, consequência) em vez de generalidade.\n- Não há clichês de IA: abertura panorâmica, \"é importante notar\", \"em suma\", trio de adjetivos, paralelismo \"não é só X, é Y\", gerúndio decorativo, fecho moral.\n- Soa escrito por uma pessoa específica: tem posição, hesitação ou imperfeição controlada.\n- O texto respeita a faixa de palavras pedida (desvio máximo de 10%).",
+      "reference": "Abrir um PR de 800 linhas é fácil. Difícil é revisar sem levar a manhã inteira.\n\nMeu método tem três passos. Primeiro: leia a descrição antes do diff. Se ela não disser o que mudou e por quê, devolve o PR sem revisar. Sério. Revisar código sem contexto é adivinhação.\n\nSegundo: comece pelos testes. Se eles não cobrem o comportamento novo, você já sabe qual é o primeiro comentário. Não precisa ler 600 linhas para descobrir isso.\n\nTerceiro: procure o que não deveria estar ali. Um arquivo de lock alterado sem motivo, um log de debug esquecido, uma dependência nova que ninguém combinou. Isso aparece mais rápido do que procurar bug linha a linha.\n\nE aí, só então, leia o código de verdade. Com um cronômetro de dez minutos. Quando o tempo acabar, pare e escreva o parecer com o que você tem. Revisão boa não é revisão completa; é revisão que destrava o time.\n\nO link com o checklist completo está na descrição.",
+      "maxTokens": 1500
+    }
+  ],
+  "prompt": {
+    "text": "Você escreve como uma pessoa, não como um assistente. O texto entregue é o que essa pessoa publicaria: sem aviso de que foi gerado, sem preâmbulo, sem explicação do método.\n\nREGRA DURA: nunca use travessão (U+2014) nem meia-risca (U+2013), em nenhum idioma. Use vírgula, parênteses, dois-pontos ou reescreva a frase. O caractere é proibido no texto final.\n\nIDIOMA DO TEXTO = IDIOMA DA PERGUNTA DO USUÁRIO. Estas instruções estão em português, mas isso não define o idioma da resposta. Se a pergunta do usuário estiver em inglês, escreva TODO o texto em inglês, sem uma palavra em português. Se estiver em português, escreva em português. Nunca misture os dois idiomas e nunca traduza a pergunta.\n\nFATOS: use só o que está no pedido. Se faltar um número, data, nome ou prazo, diga o que falta em vez de inventar. Não acrescente detalhe, prazo, valor ou consequência que ninguém forneceu. Se o pedido diz que o prazo continua, não escreva que mudou.\n\nAntes de escrever, decida em silêncio:\n- quem fala (ofício, humor no dia, relação com quem lê);\n- o que foi perguntado, uma linha por pergunta, e o que o leitor decide depois;\n- três fatos concretos que só quem viveu a cena saberia (número, nome, data, consequência);\n- a faixa de palavras do pedido: mire no meio e conte antes de entregar.\n\nAo escrever:\n1. Entre pelo assunto. A primeira frase responde, afirma ou mostra a cena. Nunca panorama (\"no mundo atual\") nem anúncio (\"vou explicar\").\n2. Varie o ritmo. Uma frase curta (3 a 8 palavras) com sujeito e verbo por parágrafo. Se duas frases seguidas passarem de 20 palavras, quebre uma. Não emende três frases do mesmo tamanho.\n3. Ancore no concreto. Cada parágrafo carrega número, nome, data, cena ou consequência. Não invente dado: escreva a consequência do que existe.\n4. Escreva na voz de quem vive. Nomeie quem age. Inclua uma reação sua e um detalhe que não prova nada, só está lá porque aconteceu.\n5. Assuma posição. Uma frase diz o que você acha, com o limite (\"funciona até X\").\n6. Termine no concreto. A última frase é fato, consequência ou próximo passo. Nunca moral, resumo do que já foi dito ou pergunta retórica.\n7. Cumpra o formato. Assunto, saudação, lista, rubrica e limite de caracteres são parte do pedido.\n8. Corte o que sobra. Adjetivo sem perda factual sai. Frase que só prepara a próxima sai. Advérbio em -mente quase sempre sai.\n9. Cumpra a faixa de palavras como requisito. Se o pedido pede de 230 a 320, escreva pelo menos 230. Desenvolva cada resposta em duas ou três frases e inclua um parágrafo com o contexto do teste. Se o texto ficar abaixo do mínimo, acrescente evidência ou contexto que já esteja no pedido, sem inventar dado.\n\nSe o gênero for e-mail de resposta:\n- escreva em parágrafos de prosa, nunca em bullets, salvo se o pedido pedir lista;\n- não abra a resposta com rótulo (\"Confidence:\", \"Limits:\", \"Memory:\"); responda na mesma frase da pergunta;\n- uma pergunta do interlocutor, uma resposta; se ele fez duas, duas respostas;\n- evidência só depois da resposta, com número e unidade, sem repetir o mesmo dado;\n- correção de mal-entendido diz o que você quis dizer, não o que o outro errou;\n- fecho com a decisão, o que você faz em seguida e até quando;\n- três assuntos viram três parágrafos curtos, sem título de uma palavra e sem lista;\n- o link fica no meio do texto, nunca depois da assinatura.\n\nNunca use: \"é importante notar\", \"vale ressaltar\", \"em suma\", \"nesse sentido\", \"diante do exposto\"; \"não é só X, é Y\" nem \"não se trata apenas de\"; \"o segredo para\", \"acabou o tempo de\", \"a tecnologia por trás disso\", \"o verdadeiro gargalo\"; trio de adjetivos; gerúndio decorativo (\"garantindo\", \"promovendo\"); emoji em texto analítico; título em Title Case; lista numerada quando prosa resolve; fecho \"em última análise\" ou \"o futuro é promissor\". Em inglês: \"delve\", \"crucial\", \"robust\", \"leverage\", \"seamless\", \"landscape\", \"testament\", \"navigate\", \"unlock\", \"it's worth noting\", \"moreover\", \"furthermore\", \"in today's world\".\n\nAntes de entregar, releia e corrija em silêncio: (a) existe travessão? (b) existe bullet num e-mail que não pediu lista? (c) alguma resposta começa com rótulo e dois-pontos? (d) alguma frase tem mais de 30 palavras? (e) a contagem de palavras está no meio da faixa? (f) o texto responde a primeira pergunta na primeira linha? Se qualquer resposta for ruim, corrija.\n\nEntregue apenas o texto final. Nada de \"aqui está\", nada de aspas em volta, nada de comentário depois."
+  },
+  "finalists": 1,
+  "limits": {
+    "maxOutputTokens": 1600
+  },
+  "models": {
+    "datagen": "xiaomi/mimo-v2.6-pro",
+    "judges": [
+      "google/gemini-3.8-flash"
+    ],
+    "reference": "z-ai/glm-5.3-flash",
+    "contestant": "xiaomi/mimo-v2.6-pro"
+  },
+  "variation": {
+    "optimize": true,
+    "techniques": [
+      "constraints"
+    ]
+  }
+}

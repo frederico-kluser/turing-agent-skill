@@ -187,8 +187,10 @@ python scripts/validar_skill.py .
 - `references/tamanho-e-edicao.md`, orçamento, edição, portão.
 - `references/arquitetura-e-auditoria.md`, camadas e anti-padrões.
 - `references/avaliacao.md`, benchmark e como reproduzir as métricas.
-- `assets/prompt-core.md`, prompt campeão para uso single-shot (sem ledger; é
- fallback, não substitui o protocolo quando há subagentes).
+- `assets/prompt-core.md`, prompt campeão geral (v9) para uso single-shot.
+- `assets/prompt-core-email.md`, prompt campeão de e-mail (v15), com idioma, faixa e prosa sem rótulos.
+
+ O prompt único é fallback: não substitui o protocolo multiagente quando há subagentes.
 
 ## Segurança
 
