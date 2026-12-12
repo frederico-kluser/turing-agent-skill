@@ -56,8 +56,10 @@ Benchmark com juiz JEV no prompt-builder (10 cenários fixos):
 
 | | IA% percebido | Critérios | Judge-score |
 | --- | ---: | ---: | ---: |
-| baseline de assistente | 61,00% | 43,3% | 35 |
-| campeão geral | 12,75% | 95,0% | 90 |
+| baseline de assistente | 51,25% | 36,7% | 50 |
+| campeão geral (v9) | 26,25% | 81,7% | 75 |
+
+Delta pareado de −25,0 p.p. (IC95% [3,0; 46,75]) nos 10 cenários recalibrados.
 
 Cenário de e-mail técnico (o caso que falhava): o prompt v11 gerava resposta
 em português para pedido em inglês, com bullets e rótulos. O v15 passa nos dois cenários na régua determinística (2/2); o v16 regrediu e foi descartado. O

@@ -1,0 +1,231 @@
+{
+  "schema": "auditoria-turing/1.0",
+  "texto_id": "email-marina-2026-12-12",
+  "lang": "pt-BR",
+  "round": 1,
+  "aspectos": {
+    "A1": {
+      "auditor": {
+        "agente": "auditor-pedido",
+        "modelo": "subagent:pt-a1"
+      },
+      "achados": [
+        {
+          "id": "P-A1-1",
+          "trecho": "O prazo de 15 de março continua mantido para a migração, mas o cenário de banco lento falhou nos testes de homologação e precisa de mais duas semanas.",
+          "categoria": "decisao_ausente",
+          "severidade": "alta",
+          "sugestao": "acrescentar a condição: 15 de março só segue se a Carla aprovar até sexta; sem isso, 29 de março"
+        },
+        {
+          "id": "P-A1-2",
+          "trecho": "A falha nesse cenário específico exige o prazo adicional para garantir a estabilidade da operação.",
+          "categoria": "repeticao",
+          "severidade": "alta",
+          "sugestao": "cortar: a falha e o prazo adicional já foram ditos no primeiro parágrafo"
+        },
+        {
+          "id": "P-A1-3",
+          "trecho": "A minha decisão é focar na correção imediata do banco lento no ambiente de homologação com a equipe.",
+          "categoria": "decisao_ausente",
+          "severidade": "media",
+          "sugestao": "trocar 'imediata' pela data em que o ajuste fica pronto"
+        },
+        {
+          "id": "P-A1-4",
+          "trecho": "Eu sigo monitorando os registros de erro até amanhã cedo para fechar o relatório técnico.",
+          "categoria": "fecho_vazio",
+          "severidade": "media",
+          "sugestao": "fechar retomando prazo e aprovação pendente, não o relatório interno"
+        }
+      ],
+      "veredictos": [],
+      "patches": [],
+      "status": "aberto"
+    },
+    "A2": {
+      "auditor": {
+        "agente": "auditor-fatos",
+        "modelo": "subagent:pt-a2"
+      },
+      "achados": [
+        {
+          "id": "P-A2-1",
+          "trecho": "O prazo de 15 de março continua mantido para a migração, mas o cenário de banco lento falhou nos testes de homologação e precisa de mais duas semanas.",
+          "categoria": "numero_inconsistente",
+          "severidade": "alta",
+          "sugestao": "explicar a condição que concilia as duas afirmações"
+        },
+        {
+          "id": "P-A2-2",
+          "trecho": "O orçamento extra de 12 mil reais é aprovado pela diretora Carla.",
+          "categoria": "dado_inventado",
+          "severidade": "alta",
+          "sugestao": "dizer que a aprovação está pendente com a Carla e o prazo de sexta"
+        },
+        {
+          "id": "P-A2-3",
+          "trecho": "A falha nesse cenário específico exige o prazo adicional para garantir a estabilidade da operação.",
+          "categoria": "causalidade_sem_prova",
+          "severidade": "media",
+          "sugestao": "atribuir a estimativa à equipe, não como garantia"
+        },
+        {
+          "id": "P-A2-4",
+          "trecho": "até amanhã cedo",
+          "categoria": "data_errada",
+          "severidade": "baixa",
+          "sugestao": "dar a data absoluta correspondente"
+        }
+      ],
+      "veredictos": [],
+      "patches": [],
+      "status": "aberto"
+    },
+    "A3": {
+      "auditor": {
+        "agente": "auditor-voz",
+        "modelo": "subagent:pt-a3"
+      },
+      "achados": [
+        {
+          "id": "P-A3-1",
+          "trecho": "O prazo de 15 de março continua mantido para a migração, mas o cenário de banco lento falhou nos testes de homologação e precisa de mais duas semanas.",
+          "categoria": "voz_ausente",
+          "severidade": "alta",
+          "sugestao": "abrir em primeira pessoa com a resposta e a ressalva"
+        },
+        {
+          "id": "P-A3-2",
+          "trecho": "O orçamento extra de 12 mil reais é aprovado pela diretora Carla.",
+          "categoria": "tom_incompativel",
+          "severidade": "media",
+          "sugestao": "trocar a passiva por 'Quem assina é a Carla, e isso precisa sair até sexta'"
+        },
+        {
+          "id": "P-A3-3",
+          "trecho": "O rollback mencionado por você ainda não foi testado em produção, pois os testes ocorreram apenas no ambiente de homologação.",
+          "categoria": "registro_errado",
+          "severidade": "media",
+          "sugestao": "assumir a correção: 'o que eu quis dizer'"
+        },
+        {
+          "id": "P-A3-4",
+          "trecho": "A minha decisão é focar na correção imediata do banco lento no ambiente de homologação com a equipe.",
+          "categoria": "posicao_ausente",
+          "severidade": "media",
+          "sugestao": "dizer o limite da decisão e o risco aceito"
+        },
+        {
+          "id": "P-A3-5",
+          "trecho": "A falha nesse cenário específico exige o prazo adicional para garantir a estabilidade da operação.",
+          "categoria": "reacao_ausente",
+          "severidade": "media",
+          "sugestao": "acrescentar meia frase sobre o que surpreendeu"
+        },
+        {
+          "id": "P-A3-6",
+          "trecho": "Eu sigo monitorando os registros de erro até amanhã cedo para fechar o relatório técnico.",
+          "categoria": "fecho_generico",
+          "severidade": "media",
+          "sugestao": "fechar com a ação da Marina até sexta"
+        }
+      ],
+      "veredictos": [],
+      "patches": [],
+      "status": "aberto"
+    },
+    "A4": {
+      "auditor": {
+        "agente": "slop-auditor",
+        "modelo": "subagent:pt-a4"
+      },
+      "achados": [
+        {
+          "id": "P-A4-1",
+          "trecho": "O prazo de 15 de março continua mantido",
+          "categoria": "semantic_redundancy",
+          "severidade": "media",
+          "sugestao": "cortar 'mantido'"
+        },
+        {
+          "id": "P-A4-2",
+          "trecho": "precisamos ajustar o cenário de banco lento antes de prosseguir",
+          "categoria": "semantic_redundancy",
+          "severidade": "media",
+          "sugestao": "manter só o essencial"
+        },
+        {
+          "id": "P-A4-3",
+          "trecho": "para garantir a estabilidade da operação",
+          "categoria": "empty_exposition",
+          "severidade": "media",
+          "sugestao": "cortar a justificativa abstrata"
+        },
+        {
+          "id": "P-A4-4",
+          "trecho": "A minha decisão é focar na correção imediata",
+          "categoria": "nominalization",
+          "severidade": "baixa",
+          "sugestao": "virar ação"
+        },
+        {
+          "id": "P-A4-5",
+          "trecho": "Eu sigo monitorando",
+          "categoria": "decorative_gerund",
+          "severidade": "baixa",
+          "sugestao": "usar 'monitoro'"
+        },
+        {
+          "id": "P-A4-6",
+          "trecho": "mencionado por você",
+          "categoria": "outro",
+          "severidade": "baixa",
+          "sugestao": "afirmar o fato sem culpar"
+        }
+      ],
+      "veredictos": [],
+      "patches": [],
+      "status": "aberto"
+    },
+    "A5": {
+      "auditor": {
+        "agente": "auditor-lingua",
+        "modelo": "subagent:pt-a5"
+      },
+      "achados": [],
+      "veredictos": [],
+      "patches": [],
+      "status": "aberto"
+    },
+    "A6": {
+      "auditor": {
+        "agente": "calibrador-registro",
+        "modelo": "subagent:pt-a6"
+      },
+      "achados": [
+        {
+          "id": "P-A6-1",
+          "trecho": "O prazo de 15 de março continua mantido para a migração, mas o cenário de banco lento falhou nos testes de homologação e precisa de mais duas semanas.",
+          "categoria": "saudacao_ausente",
+          "severidade": "media",
+          "sugestao": "abrir com 'Marina,' e responder na primeira linha"
+        },
+        {
+          "id": "P-A6-2",
+          "trecho": "Eu sigo monitorando os registros de erro até amanhã cedo para fechar o relatório técnico.",
+          "categoria": "assinatura_ausente",
+          "severidade": "baixa",
+          "sugestao": "acrescentar 'Abraço, [nome]'"
+        }
+      ],
+      "veredictos": [],
+      "patches": [],
+      "status": "aberto"
+    }
+  },
+  "checks": {
+    "travessoes": 0,
+    "entidades_preservadas": true
+  }
+}

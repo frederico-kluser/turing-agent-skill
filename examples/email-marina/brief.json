@@ -1,0 +1,36 @@
+{
+  "texto_id": "email-marina-2026-12-12",
+  "lang": "pt-BR",
+  "genre": "email-resposta",
+  "register": "R1",
+  "length": "short",
+  "palavras_min": 120,
+  "palavras_max": 190,
+  "perguntas": [
+    "O prazo de migração continua 15 de março?",
+    "Quem aprova o orçamento extra de R$ 12 mil?",
+    "Qual é o link do painel de incidentes?"
+  ],
+  "decisoes_esperadas": [
+    "dizer se o prazo continua e sob qual condição",
+    "nomear quem aprova o orçamento e o que acontece se não aprovar",
+    "corrigir que o rollback só foi testado em homologação",
+    "declarar o próximo passo e até quando"
+  ],
+  "fatos_ancora": [
+    "prazo de 15 de março continua, com ressalva",
+    "teste de rollback passou em homologação, não em produção",
+    "3 dos 4 cenários passaram; o de banco lento falhou",
+    "o ajuste do banco lento pede mais duas semanas",
+    "quem aprova o orçamento de R$ 12 mil é a diretora Carla",
+    "se Carla aprovar até sexta, o ajuste entra no mesmo ciclo e o prazo segue",
+    "se não aprovar, a migração fica para 29 de março",
+    "painel: https://status.exemplo.com/incidentes"
+  ],
+  "entidades": [
+    "15 de março", "12 mil", "Carla", "https://status.exemplo.com/incidentes",
+    "3 dos 4", "duas semanas", "29 de março", "sexta"
+  ],
+  "publico": "Marina, gerente de operações",
+  "objetivo": "responder às três perguntas, corrigir o mal-entendido sobre o rollback e fechar o próximo passo"
+}

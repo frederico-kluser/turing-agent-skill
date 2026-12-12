@@ -1,0 +1,5 @@
+O prazo de 15 de março continua mantido para a migração, mas o cenário de banco lento falhou nos testes de homologação e precisa de mais duas semanas. O orçamento extra de 12 mil reais é aprovado pela diretora Carla. O link do painel de incidentes é https://status.exemplo.com/incidentes.
+
+O rollback mencionado por você ainda não foi testado em produção, pois os testes ocorreram apenas no ambiente de homologação. O teste em homologação passou em três dos quatro cenários planejados, e agora precisamos ajustar o cenário de banco lento antes de prosseguir. A falha nesse cenário específico exige o prazo adicional para garantir a estabilidade da operação.
+
+A minha decisão é focar na correção imediata do banco lento no ambiente de homologação com a equipe. Eu sigo monitorando os registros de erro até amanhã cedo para fechar o relatório técnico.

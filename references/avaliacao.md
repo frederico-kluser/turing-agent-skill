@@ -53,9 +53,9 @@ O prompt foi evoluído em 10 ciclos com a mesma suíte de 10 cenários. Resumo
 
 | | IA% | Critérios | Judge-score |
 | --- | ---: | ---: | ---: |
-| baseline de assistente | 61,00% | 43,3% | 35 |
-| campeão (v9) | 12,75% | 95,0% | 90 |
-| delta pareado | −48,25 p.p. [35,0; 61,0] | +51,7 p.p. | +55 |
+| baseline de assistente | 51,25% | 36,7% | 50 |
+| campeão (v9) | 26,25% | 81,7% | 75 |
+| delta pareado | −25,0 p.p. [3,0; 46,75] | +45,0 p.p. | +25 |
 
 Ganhos por bloco: regras de voz (−30 p.p.), anti-folheto e reação pessoal
 (−6 p.p.), enquadramento como relato de vivência (−7 p.p.). Prescrever escala

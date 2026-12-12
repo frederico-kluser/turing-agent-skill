@@ -232,3 +232,30 @@ gênero**. Ficam dois prompts campeões:
 | --- | --- | --- |
 | geral (post, blog, mensagem, etc.) | `assets/prompt-core.md` (v9) | 12,75% de IA, 95% dos critérios |
 | e-mail de resposta (PT/EN) | `assets/prompt-core-email.md` (v15) | 2/2 na régua determinística |
+
+## Recalibração (2026-12-12): os números antigos estavam inflados
+
+Os 10 cenários gerais tinham faixas de palavras que **não batiam com as
+referências humanas**. Cinco das dez referências ficavam abaixo do mínimo
+pedido (ex.: 70 palavras numa faixa de 90 a 130). Isso empurrava o modelo para
+textos curtos e inflava o ganho medido.
+
+As faixas foram recalculadas a partir da referência (±10%) e a pergunta de cada
+cenário foi reescrita para a faixa nova. Rodando de novo, com o mesmo juiz:
+
+| | IA% | Critérios | Judge-score | Determinístico |
+| --- | ---: | ---: | ---: | ---: |
+| v0 baseline | **51,25** | 36,7% | 50 | 8/10 |
+| v9 campeão | **26,25** | 81,7% | 75 | 8/10 |
+| delta pareado | **−25,0 p.p.** | +45,0 p.p. | +25 | 0 |
+
+IC95% pareado do delta: [3,0; 46,75]. O ganho continua significativo, mas é
+**25 p.p., não 48**. O número 61,0 → 12,75 do relatório anterior fica
+registrado como medição com faixas desalinhadas e não deve ser citado.
+
+Observação: a conformidade determinística é 8/10 nos dois porque ela mede
+formato (travessão, idioma, bullets, rótulos, faixa), não qualidade. Quem mede
+qualidade no texto geral é o JEV; no e-mail, o JEV não distingue e a régua
+determinística é a primária.
+
+
