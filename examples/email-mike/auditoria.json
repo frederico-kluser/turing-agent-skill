@@ -1,0 +1,847 @@
+{
+  "schema": "auditoria-turing/1.0",
+  "texto_id": "email-mike-2026-12-11",
+  "lang": "en",
+  "round": 1,
+  "aspectos": {
+    "A1": {
+      "auditor": {
+        "agente": "auditor-pedido",
+        "modelo": "subagent:aud-a1"
+      },
+      "achados": [
+        {
+          "id": "A1-1",
+          "trecho": "One question before they land — is there a shape you want independent measurements in?",
+          "categoria": "pergunta_sem_resposta",
+          "severidade": "alta",
+          "sugestao": "declarar o formato aceito e apontar o JSON já publicado, sem devolver a pergunta"
+        },
+        {
+          "id": "A1-2",
+          "trecho": "On limits, I assumed Chromium's (choice 2–26, score 2–11); if a compact backend caps at 16, a page authors 20 options and only finds out in create().",
+          "categoria": "pergunta_sem_resposta",
+          "severidade": "media",
+          "sugestao": "fechar o condicional: dizer o que vale de fato para choice e score"
+        },
+        {
+          "id": "A1-3",
+          "trecho": "Good — that answers both.",
+          "categoria": "contexto_antes_da_resposta",
+          "severidade": "media",
+          "sugestao": "começar pela resposta de confidence"
+        },
+        {
+          "id": "A1-4",
+          "trecho": "Three issues coming: mobile, limits on #5, the confidence text.",
+          "categoria": "decisao_ausente",
+          "severidade": "media",
+          "sugestao": "dizer até quando manda o PR e abre as três issues"
+        },
+        {
+          "id": "A1-5",
+          "trecho": "That goes in #5.",
+          "categoria": "repeticao",
+          "severidade": "baixa",
+          "sugestao": "dizer o destino uma vez só"
+        },
+        {
+          "id": "A1-6",
+          "trecho": "Safari ran with the bench page's no-gesture mode, so the download prompt is waived; nothing else changed.",
+          "categoria": "assunto_errado",
+          "severidade": "baixa",
+          "sugestao": "mover para nota final ou cortar"
+        }
+      ],
+      "veredictos": [
+        {
+          "achado_id": "A1-1",
+          "veredito": "confirma",
+          "verificador": "ver-a1-2",
+          "evidencia": "o texto devolve a pergunta em vez de declarar o formato",
+          "confianca": 0.7
+        },
+        {
+          "achado_id": "A1-1",
+          "veredito": "refuta",
+          "verificador": "ver-a1-1",
+          "evidencia": "perguntar o formato é a proposta de medição do brief",
+          "confianca": 0.72
+        },
+        {
+          "achado_id": "A1-2",
+          "veredito": "refuta",
+          "verificador": "ver-a1-2",
+          "evidencia": "o brief só pede registrar limits no #5",
+          "confianca": 0.62
+        },
+        {
+          "achado_id": "A1-2",
+          "veredito": "refuta",
+          "verificador": "ver-a1-1",
+          "evidencia": "fechar o condicional exigiria dado que o brief não tem",
+          "confianca": 0.8
+        },
+        {
+          "achado_id": "A1-3",
+          "veredito": "refuta",
+          "verificador": "ver-a1-2",
+          "evidencia": "reconhecimento de uma linha, não contexto longo",
+          "confianca": 0.72
+        },
+        {
+          "achado_id": "A1-3",
+          "veredito": "confirma",
+          "verificador": "ver-a1-1",
+          "evidencia": "a primeira linha não responde nenhuma pergunta",
+          "confianca": 0.88
+        },
+        {
+          "achado_id": "A1-4",
+          "veredito": "refuta",
+          "verificador": "ver-a1-2",
+          "evidencia": "o próximo passo já está declarado",
+          "confianca": 0.7
+        },
+        {
+          "achado_id": "A1-4",
+          "veredito": "refuta",
+          "verificador": "ver-a1-1",
+          "evidencia": "o prazo pedido não está no brief",
+          "confianca": 0.66
+        },
+        {
+          "achado_id": "A1-5",
+          "veredito": "refuta",
+          "verificador": "ver-a1-2",
+          "evidencia": "as duas menções ao #5 têm funções distintas",
+          "confianca": 0.6
+        },
+        {
+          "achado_id": "A1-5",
+          "veredito": "refuta",
+          "verificador": "ver-a1-1",
+          "evidencia": "o fecho recapitula o issue, não repete conteúdo",
+          "confianca": 0.62
+        },
+        {
+          "achado_id": "A1-6",
+          "veredito": "refuta",
+          "verificador": "ver-a1-2",
+          "evidencia": "registra a condição de execução da medição",
+          "confianca": 0.68
+        },
+        {
+          "achado_id": "A1-6",
+          "veredito": "refuta",
+          "verificador": "ver-a1-1",
+          "evidencia": "é nota metodológica ligada aos números",
+          "confianca": 0.65
+        },
+        {
+          "achado_id": "A1-1",
+          "veredito": "confirma",
+          "verificador": "ver-a1-1-tie",
+          "evidencia": "a decisão esperada (declarar o formato) não é dada; a pergunta volta ao Mike",
+          "confianca": 0.8
+        }
+      ],
+      "patches": [
+        {
+          "achado_id": "A1-1",
+          "aplicado": true,
+          "trecho_novo": "One note before they land. I'll put independent measurements in the shared benchmark shape, unless you want a different one."
+        }
+      ],
+      "status": "fechado"
+    },
+    "A2": {
+      "auditor": {
+        "agente": "auditor-fatos",
+        "modelo": "subagent:aud-a2"
+      },
+      "achados": [
+        {
+          "id": "A2-1",
+          "trecho": "same parity, 205/897 ms on the second run (211/938 on the first)",
+          "categoria": "numero_inconsistente",
+          "severidade": "alta",
+          "sugestao": "dizer que são duas execuções do Brave e qual par é o canônico"
+        },
+        {
+          "id": "A2-2",
+          "trecho": "644 MB of F16 weights land at 269.5 MB of live GPU with the table off it",
+          "categoria": "numero_sem_unidade",
+          "severidade": "media",
+          "sugestao": "dizer onde e como 269.5 MB foi medido e o que fica de fora"
+        },
+        {
+          "id": "A2-3",
+          "trecho": "Δp 8.47e-6",
+          "categoria": "numero_sem_unidade",
+          "severidade": "media",
+          "sugestao": "nomear a métrica e confirmar que corpus e oracle são os mesmos do 1.7e-5"
+        },
+        {
+          "id": "A2-4",
+          "trecho": "It shows on macOS too (198/757).",
+          "categoria": "numero_sem_unidade",
+          "severidade": "media",
+          "sugestao": "repetir unidade e dizer que é p50/p95 do macOS"
+        },
+        {
+          "id": "A2-5",
+          "trecho": "because longer queues hang WebKit",
+          "categoria": "causalidade_sem_prova",
+          "severidade": "media",
+          "sugestao": "apresentar como observação, não como causa estabelecida"
+        },
+        {
+          "id": "A2-6",
+          "trecho": "That ledger is the only number anyone can publish.",
+          "categoria": "causalidade_sem_prova",
+          "severidade": "media",
+          "sugestao": "remover a afirmação absoluta ou explicar a base"
+        },
+        {
+          "id": "A2-7",
+          "trecho": "The 4× gap between p50 and p95",
+          "categoria": "arredondamento_sem_aviso",
+          "severidade": "baixa",
+          "sugestao": "qualificar como cerca de 4×"
+        }
+      ],
+      "veredictos": [
+        {
+          "achado_id": "A2-1",
+          "veredito": "refuta",
+          "verificador": "ver-a2-1",
+          "evidencia": "as duas execuções estão identificadas",
+          "confianca": 0.92
+        },
+        {
+          "achado_id": "A2-1",
+          "veredito": "refuta",
+          "verificador": "ver-a2-2",
+          "evidencia": "o texto nomeia Brave e as duas execuções",
+          "confianca": 0.92
+        },
+        {
+          "achado_id": "A2-2",
+          "veredito": "refuta",
+          "verificador": "ver-a2-1",
+          "evidencia": "os números têm MB e o brief não traz método",
+          "confianca": 0.78
+        },
+        {
+          "achado_id": "A2-2",
+          "veredito": "refuta",
+          "verificador": "ver-a2-2",
+          "evidencia": "pedir método exigiria informação nova",
+          "confianca": 0.86
+        },
+        {
+          "achado_id": "A2-3",
+          "veredito": "refuta",
+          "verificador": "ver-a2-1",
+          "evidencia": "Δp é adimensional e a frase fixa corpus/oracle",
+          "confianca": 0.88
+        },
+        {
+          "achado_id": "A2-3",
+          "veredito": "refuta",
+          "verificador": "ver-a2-2",
+          "evidencia": "nomear mais seria inventar dado",
+          "confianca": 0.85
+        },
+        {
+          "achado_id": "A2-4",
+          "veredito": "confirma",
+          "verificador": "ver-a2-1",
+          "evidencia": "198/757 sem ms nem rótulo p50/p95",
+          "confianca": 0.74
+        },
+        {
+          "achado_id": "A2-4",
+          "veredito": "refuta",
+          "verificador": "ver-a2-2",
+          "evidencia": "herda ms e o par da frase anterior",
+          "confianca": 0.72
+        },
+        {
+          "achado_id": "A2-5",
+          "veredito": "confirma",
+          "verificador": "ver-a2-1",
+          "evidencia": "causalidade não sustentada pelo brief",
+          "confianca": 0.72
+        },
+        {
+          "achado_id": "A2-5",
+          "veredito": "confirma",
+          "verificador": "ver-a2-2",
+          "evidencia": "o 'because' afirma causa que o brief não tem",
+          "confianca": 0.78
+        },
+        {
+          "achado_id": "A2-6",
+          "veredito": "refuta",
+          "verificador": "ver-a2-1",
+          "evidencia": "tema de estilo, não de fato",
+          "confianca": 0.62
+        },
+        {
+          "achado_id": "A2-6",
+          "veredito": "confirma",
+          "verificador": "ver-a2-2",
+          "evidencia": "absoluto 'anyone' sem fonte",
+          "confianca": 0.7
+        },
+        {
+          "achado_id": "A2-6",
+          "veredito": "confirma",
+          "verificador": "ver-a2-6-tie",
+          "evidencia": "absoluto não sustentado; sugestão preserva números",
+          "confianca": 0.78
+        },
+        {
+          "achado_id": "A2-7",
+          "veredito": "confirma",
+          "verificador": "ver-a2-1",
+          "evidencia": "897/205 = 4,38x, '4x' sem 'cerca de'",
+          "confianca": 0.64
+        },
+        {
+          "achado_id": "A2-7",
+          "veredito": "confirma",
+          "verificador": "ver-a2-2",
+          "evidencia": "arredondamento sem aviso",
+          "confianca": 0.65
+        },
+        {
+          "achado_id": "A2-4",
+          "veredito": "refuta",
+          "verificador": "ver-a2-4-tie",
+          "evidencia": "a base (gap p50/p95) e a unidade ms estão no mesmo parágrafo",
+          "confianca": 0.8
+        }
+      ],
+      "patches": [
+        {
+          "achado_id": "A2-5",
+          "aplicado": true,
+          "trecho_novo": "because longer queues seem to hang WebKit"
+        },
+        {
+          "achado_id": "A2-7",
+          "aplicado": true,
+          "trecho_novo": "The roughly 4× gap"
+        },
+        {
+          "achado_id": "A2-6",
+          "aplicado": true,
+          "trecho_novo": "That ledger is the only number I can publish."
+        }
+      ],
+      "status": "aberto"
+    },
+    "A3": {
+      "auditor": {
+        "agente": "auditor-voz",
+        "modelo": "subagent:aud-a3"
+      },
+      "achados": [
+        {
+          "id": "A3-1",
+          "trecho": "Good — that answers both.",
+          "categoria": "tom_incompativel",
+          "severidade": "media",
+          "sugestao": "abrir com a resposta, sem avaliar a mensagem do Mike"
+        },
+        {
+          "id": "A3-2",
+          "trecho": "I think you read my last mail as parity measured on iOS. It wasn't.",
+          "categoria": "tom_incompativel",
+          "severidade": "media",
+          "sugestao": "assumir metade da confusão em vez de corrigir a leitura dele"
+        },
+        {
+          "id": "A3-3",
+          "trecho": "Three issues coming: mobile, limits on #5, the confidence text.",
+          "categoria": "registro_errado",
+          "severidade": "media",
+          "sugestao": "dizer o que cada issue precisa do Mike"
+        },
+        {
+          "id": "A3-4",
+          "trecho": "Safari ran with the bench page's no-gesture mode, so the download prompt is waived; nothing else changed.",
+          "categoria": "registro_errado",
+          "severidade": "baixa",
+          "sugestao": "virar frase de gente"
+        }
+      ],
+      "veredictos": [
+        {
+          "achado_id": "A3-1",
+          "veredito": "refuta",
+          "verificador": "ver-a3-1",
+          "evidencia": "reação humana de colega, tom compatível",
+          "confianca": 0.62
+        },
+        {
+          "achado_id": "A3-2",
+          "veredito": "refuta",
+          "verificador": "ver-a3-1",
+          "evidencia": "correção amortecida por 'I think'",
+          "confianca": 0.66
+        },
+        {
+          "achado_id": "A3-3",
+          "veredito": "refuta",
+          "verificador": "ver-a3-1",
+          "evidencia": "registro compatível com R1",
+          "confianca": 0.7
+        },
+        {
+          "achado_id": "A3-4",
+          "veredito": "refuta",
+          "verificador": "ver-a3-1",
+          "evidencia": "nota de método coerente com o domínio",
+          "confianca": 0.6
+        }
+      ],
+      "patches": [],
+      "status": "fechado"
+    },
+    "A4": {
+      "auditor": {
+        "agente": "slop-auditor",
+        "modelo": "subagent:aud-a4"
+      },
+      "achados": [
+        {
+          "id": "A4-1",
+          "trecho": "Good — that answers both.",
+          "categoria": "travessao",
+          "severidade": "alta",
+          "sugestao": "Good: that answers both."
+        },
+        {
+          "id": "A4-2",
+          "trecho": "One question before they land — is there a shape you want independent measurements in?",
+          "categoria": "travessao",
+          "severidade": "alta",
+          "sugestao": "ponto antes da pergunta"
+        },
+        {
+          "id": "A4-3",
+          "trecho": "choice 2–26, score 2–11",
+          "categoria": "travessao",
+          "severidade": "alta",
+          "sugestao": "hífen: 2-26, 2-11"
+        },
+        {
+          "id": "A4-4",
+          "trecho": "Three issues coming:",
+          "categoria": "staging",
+          "severidade": "media",
+          "sugestao": "listar os três itens direto"
+        },
+        {
+          "id": "A4-5",
+          "trecho": "My bet: the engine's pacing.",
+          "categoria": "staging",
+          "severidade": "media",
+          "sugestao": "virar oração, sem rótulo"
+        },
+        {
+          "id": "A4-6",
+          "trecho": "That ledger is the only number anyone can publish.",
+          "categoria": "importance_inflation",
+          "severidade": "baixa",
+          "sugestao": "trocar a coroação pelo dado"
+        }
+      ],
+      "veredictos": [
+        {
+          "achado_id": "A4-1",
+          "veredito": "confirma",
+          "verificador": "ver-a4-1",
+          "evidencia": "U+2014 literal proibido",
+          "confianca": 0.99
+        },
+        {
+          "achado_id": "A4-1",
+          "veredito": "confirma",
+          "verificador": "ver-a4-2",
+          "evidencia": "travessão proibido sem exceção",
+          "confianca": 0.97
+        },
+        {
+          "achado_id": "A4-2",
+          "veredito": "confirma",
+          "verificador": "ver-a4-1",
+          "evidencia": "U+2014 antes da pergunta",
+          "confianca": 0.98
+        },
+        {
+          "achado_id": "A4-2",
+          "veredito": "confirma",
+          "verificador": "ver-a4-2",
+          "evidencia": "travessão no meio da pergunta",
+          "confianca": 0.96
+        },
+        {
+          "achado_id": "A4-3",
+          "veredito": "confirma",
+          "verificador": "ver-a4-1",
+          "evidencia": "U+2013 nos intervalos",
+          "confianca": 0.95
+        },
+        {
+          "achado_id": "A4-3",
+          "veredito": "confirma",
+          "verificador": "ver-a4-2",
+          "evidencia": "meia-risca proibida",
+          "confianca": 0.98
+        },
+        {
+          "achado_id": "A4-4",
+          "veredito": "refuta",
+          "verificador": "ver-a4-1",
+          "evidencia": "enumeração funcional, não suspense",
+          "confianca": 0.7
+        },
+        {
+          "achado_id": "A4-4",
+          "veredito": "refuta",
+          "verificador": "ver-a4-2",
+          "evidencia": "o anúncio entrega os três itens",
+          "confianca": 0.85
+        },
+        {
+          "achado_id": "A4-5",
+          "veredito": "refuta",
+          "verificador": "ver-a4-1",
+          "evidencia": "hedge epistêmico legítimo",
+          "confianca": 0.8
+        },
+        {
+          "achado_id": "A4-5",
+          "veredito": "refuta",
+          "verificador": "ver-a4-2",
+          "evidencia": "'My bet' enuncia a hipótese",
+          "confianca": 0.8
+        },
+        {
+          "achado_id": "A4-6",
+          "veredito": "refuta",
+          "verificador": "ver-a4-1",
+          "evidencia": "consequência do fato, não inflação",
+          "confianca": 0.62
+        },
+        {
+          "achado_id": "A4-6",
+          "veredito": "refuta",
+          "verificador": "ver-a4-2",
+          "evidencia": "inferência do dado anterior",
+          "confianca": 0.55
+        }
+      ],
+      "patches": [
+        {
+          "achado_id": "A4-1",
+          "aplicado": true,
+          "trecho_novo": "Good: that answers both."
+        },
+        {
+          "achado_id": "A4-2",
+          "aplicado": true,
+          "trecho_novo": "One question before they land. Is there a shape you want independent measurements in?"
+        },
+        {
+          "achado_id": "A4-3",
+          "aplicado": true,
+          "trecho_novo": "choice 2-26, score 2-11"
+        }
+      ],
+      "status": "fechado"
+    },
+    "A5": {
+      "auditor": {
+        "agente": "auditor-lingua",
+        "modelo": "subagent:aud-a5"
+      },
+      "achados": [
+        {
+          "id": "A5-1",
+          "trecho": "Good — that answers both.",
+          "categoria": "travessao",
+          "severidade": "alta",
+          "sugestao": "Good, that answers both."
+        },
+        {
+          "id": "A5-2",
+          "trecho": "choice 2–26, score 2–11",
+          "categoria": "travessao",
+          "severidade": "alta",
+          "sugestao": "choice 2-26, score 2-11"
+        },
+        {
+          "id": "A5-3",
+          "trecho": "before they land — is there a shape you want independent measurements in?",
+          "categoria": "travessao",
+          "severidade": "alta",
+          "sugestao": "dois-pontos antes da pergunta"
+        },
+        {
+          "id": "A5-4",
+          "trecho": "It shows on macOS too (198/757).",
+          "categoria": "ambiguidade",
+          "severidade": "media",
+          "sugestao": "The same p50/p95 gap shows on macOS too (198/757 ms)."
+        },
+        {
+          "id": "A5-5",
+          "trecho": "a page authors 20 options and only finds out in create()",
+          "categoria": "ambiguidade",
+          "severidade": "media",
+          "sugestao": "an author puts 20 options on a page and only finds out in create()"
+        },
+        {
+          "id": "A5-6",
+          "trecho": "with the table off it",
+          "categoria": "regência",
+          "severidade": "media",
+          "sugestao": "without the lookup table"
+        },
+        {
+          "id": "A5-7",
+          "trecho": "limits on #5",
+          "categoria": "regência",
+          "severidade": "media",
+          "sugestao": "limits in #5"
+        },
+        {
+          "id": "A5-8",
+          "trecho": "(211/938 on the first), 3/3.",
+          "categoria": "frase_truncada",
+          "severidade": "media",
+          "sugestao": "(211/938 on the first), 3 out of 3 sessions."
+        }
+      ],
+      "veredictos": [
+        {
+          "achado_id": "A5-1",
+          "veredito": "confirma",
+          "verificador": "ver-a5-1",
+          "evidencia": "U+2014 proibido",
+          "confianca": 0.99
+        },
+        {
+          "achado_id": "A5-1",
+          "veredito": "confirma",
+          "verificador": "ver-a5-2",
+          "evidencia": "travessão em qualquer ocorrência",
+          "confianca": 0.97
+        },
+        {
+          "achado_id": "A5-2",
+          "veredito": "confirma",
+          "verificador": "ver-a5-1",
+          "evidencia": "U+2013 proibido",
+          "confianca": 0.99
+        },
+        {
+          "achado_id": "A5-2",
+          "veredito": "confirma",
+          "verificador": "ver-a5-2",
+          "evidencia": "en dash proibido",
+          "confianca": 0.95
+        },
+        {
+          "achado_id": "A5-3",
+          "veredito": "confirma",
+          "verificador": "ver-a5-1",
+          "evidencia": "U+2014 antes da pergunta",
+          "confianca": 0.98
+        },
+        {
+          "achado_id": "A5-3",
+          "veredito": "confirma",
+          "verificador": "ver-a5-2",
+          "evidencia": "travessão emendando a pergunta",
+          "confianca": 0.94
+        },
+        {
+          "achado_id": "A5-4",
+          "veredito": "refuta",
+          "verificador": "ver-a5-1",
+          "evidencia": "'It' retoma o gap da frase anterior",
+          "confianca": 0.66
+        },
+        {
+          "achado_id": "A5-4",
+          "veredito": "refuta",
+          "verificador": "ver-a5-2",
+          "evidencia": "referência inequívoca",
+          "confianca": 0.8
+        },
+        {
+          "achado_id": "A5-5",
+          "veredito": "confirma",
+          "verificador": "ver-a5-1",
+          "evidencia": "página não pratica 'authors'",
+          "confianca": 0.63
+        },
+        {
+          "achado_id": "A5-5",
+          "veredito": "refuta",
+          "verificador": "ver-a5-2",
+          "evidencia": "elipse corrente em prosa técnica",
+          "confianca": 0.7
+        },
+        {
+          "achado_id": "A5-6",
+          "veredito": "refuta",
+          "verificador": "ver-a5-1",
+          "evidencia": "'off it' aceitável",
+          "confianca": 0.6
+        },
+        {
+          "achado_id": "A5-6",
+          "veredito": "refuta",
+          "verificador": "ver-a5-2",
+          "evidencia": "troca acrescenta especificidade",
+          "confianca": 0.72
+        },
+        {
+          "achado_id": "A5-7",
+          "veredito": "refuta",
+          "verificador": "ver-a5-1",
+          "evidencia": "'on #5' idiomático",
+          "confianca": 0.68
+        },
+        {
+          "achado_id": "A5-7",
+          "veredito": "refuta",
+          "verificador": "ver-a5-2",
+          "evidencia": "preferência editorial",
+          "confianca": 0.65
+        },
+        {
+          "achado_id": "A5-8",
+          "veredito": "refuta",
+          "verificador": "ver-a5-1",
+          "evidencia": "3/3 é notação de contagem",
+          "confianca": 0.7
+        },
+        {
+          "achado_id": "A5-8",
+          "veredito": "refuta",
+          "verificador": "ver-a5-2",
+          "evidencia": "abreviação métrica deliberada",
+          "confianca": 0.82
+        },
+        {
+          "achado_id": "A5-5",
+          "veredito": "refuta",
+          "verificador": "ver-a5-5-tie",
+          "evidencia": "não há ambiguidade de referente; 'authors' é escolha lexical",
+          "confianca": 0.75
+        }
+      ],
+      "patches": [
+        {
+          "achado_id": "A5-1",
+          "aplicado": true,
+          "trecho_novo": "Good: that answers both.",
+          "nota": "duplicado de A4-1"
+        },
+        {
+          "achado_id": "A5-2",
+          "aplicado": true,
+          "trecho_novo": "choice 2-26, score 2-11",
+          "nota": "duplicado de A4-3"
+        },
+        {
+          "achado_id": "A5-3",
+          "aplicado": true,
+          "trecho_novo": "One question before they land. Is there a shape you want independent measurements in?",
+          "nota": "duplicado de A4-2"
+        }
+      ],
+      "status": "fechado"
+    },
+    "A6": {
+      "auditor": {
+        "agente": "calibrador-registro",
+        "modelo": "subagent:aud-a6"
+      },
+      "achados": [
+        {
+          "id": "A6-1",
+          "trecho": "Safari 26.6.3: Δp 8.47e-6, top-1 156/156, p50/p95 205/897 ms, 269.5 MB of GPU, 3/3 sessions, no failures.",
+          "categoria": "paragrafo_longo",
+          "severidade": "media",
+          "sugestao": "quebrar em dois blocos"
+        },
+        {
+          "id": "A6-2",
+          "trecho": "Three issues coming: mobile, limits on #5, the confidence text.",
+          "categoria": "fecho_sem_prazo",
+          "severidade": "baixa",
+          "sugestao": "dizer quando: all three by Friday"
+        }
+      ],
+      "veredictos": [
+        {
+          "achado_id": "A6-1",
+          "veredito": "refuta",
+          "verificador": "ver-a6-1",
+          "evidencia": "parágrafo de 17 palavras, não 109",
+          "confianca": 0.87
+        },
+        {
+          "achado_id": "A6-2",
+          "veredito": "refuta",
+          "verificador": "ver-a6-1",
+          "evidencia": "prazo não é categoria de A6; sugestão inventa data",
+          "confianca": 0.82
+        }
+      ],
+      "patches": [],
+      "status": "fechado"
+    }
+  },
+  "checks": {
+    "travessoes": 0,
+    "entidades_preservadas": true,
+    "patches_portao": [
+      {
+        "id": "G1",
+        "regra": "rotulo",
+        "aplicado": true
+      },
+      {
+        "id": "G2",
+        "regra": "rotulo",
+        "aplicado": true
+      },
+      {
+        "id": "G3",
+        "regra": "rotulo",
+        "aplicado": true
+      },
+      {
+        "id": "G4",
+        "regra": "rotulo",
+        "aplicado": true
+      },
+      {
+        "id": "G5",
+        "regra": "rotulo",
+        "aplicado": true
+      }
+    ]
+  }
+}

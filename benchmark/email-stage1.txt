@@ -1,0 +1,7 @@
+O prazo de 15 de março precisa ser estendido em duas semanas porque o cenário de banco lento falhou nos testes em homologação realizados no último dia 10. 
+
+Você comentou sobre o rollback em produção, mas o procedimento foi validado apenas no ambiente de homologação. Faltam simular duas falhas de rede e ajustar o script de rollback no servidor primário antes da virada. 
+
+O orçamento extra de R$ 12 mil já está aprovado pela diretora Carla. Acompanhe a evolução das correções no painel de incidentes através de https://status.exemplo.com/incidentes, onde centralizo os registros da equipe. 
+
+Vou atualizar o cronograma com a nova data e envio o plano revisado até amanhã cedo para o seu ciente.

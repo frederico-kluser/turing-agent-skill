@@ -42,12 +42,12 @@ nomear quem age.
 Os sinais com maior peso de julgamento:
 
 - **Staging**: anunciar o que vai dizer em vez de dizer ("Vou explicar três
-  pontos", "Neste artigo veremos"). [P]
+ pontos", "Neste artigo veremos"). [P]
 - **Paralelismo negativo**: "não é só X, é Y", "não se trata apenas de".
-  [L] uma ocorrência já justifica edição.
+ [L] uma ocorrência já justifica edição.
 - **Espectro falso**: "de startups locais a gigantes globais" sem escala. [P]
 - **Conclusão genérica**: "no fim, o que importa é..." ou "o futuro é
-  promissor". [P+L]
+ promissor". [P+L]
 - **Pergunta retórica respondida**: "E o resultado? Foi positivo." [L]
 - **Fecho dramático de uma linha**: "E isso muda tudo." [L]
 - **Tese soletrada**: repetir em abertura e fecho o que a cena já mostra. [P]
@@ -57,12 +57,12 @@ Os sinais com maior peso de julgamento:
 
 | Sinal | Limiar prático |
 | --- | --- |
-| Travessão duplo (—) | ≤1 no texto; 0 em PT-BR comercial/casual |
+| Travessão duplo (,) | 0 no texto, em qualquer registro |
 | Dois-pontos | ≤1 por 500 palavras |
 | Negrito no início de cada bullet | zero |
 | Title Case em título PT-BR | zero (caixa de frase) |
 | Emoji em texto analítico | zero |
-| Parágrafos simétricos | variar 40–180 palavras |
+| Parágrafos simétricos | variar 40-180 palavras |
 | Lista onde cabia prosa | lista só com 4+ itens paralelos |
 | Fragmentos empilhados | nunca três seguidos ("Sem fila. Sem burocracia.") |
 
@@ -82,45 +82,45 @@ Os sinais com maior peso de julgamento:
 | CV do comprimento de frase | ≥0,32 (ideal 0,37) | <0,32 |
 | Burstiness de Goh-Barabási | > −0,35 | ≈ −0,61 |
 | Palavras por parágrafo | ≥85 (média 115) | 71 |
-| Vírgulas por 100 palavras | 3,5–5,2 | >5,5 |
+| Vírgulas por 100 palavras | 3,5-5,2 | >5,5 |
 | Expressões numéricas por 100 palavras | ≥1,2 | 0,88 |
-| Frases na banda 15–22 palavras | <40% | >40% |
-| Travessões por 1.000 palavras | 0–1 | 10,6 (varia por fornecedor) |
+| Frases na banda 15-22 palavras | <40% | >40% |
+| Travessões por 1.000 palavras | 0-1 | 10,6 (varia por fornecedor) |
 
 Cuidado: métrica em texto com menos de 200 palavras é ruído (falsos positivos
-de 15–40% em detectores). Em `short`, desligue o CV e use contraste mínimo: uma
+de 15-40% em detectores). Em `short`, desligue o CV e use contraste mínimo: uma
 frase de até 8 palavras e uma de 20+.
 
 ## Regras transversais
 
 1. **Não peça ao modelo para se autoavaliar**: a precisão de autoidentificação
-   de slop é baixa (0,16) e o recall menor ainda (0,03). Use inspetor separado
-   e linter externo.
+ de slop é baixa (0,16) e o recall menor ainda (0,03). Use inspetor separado
+ e linter externo.
 2. **Não "humanize" reescrevendo com IA**: a edição por IA cria uma segunda
-   assinatura estilométrica (entropia cai, densidade lexical sobe). Edite
-   cirurgicamente.
+ assinatura estilométrica (entropia cai, densidade lexical sobe). Edite
+ cirurgicamente.
 3. **Listas de palavras envelhecem**: recalibre a cada versão de modelo.
 4. **Travessão não é tell universal**: mede 0 em PT-BR humano e 0 em alguns
-   modelos; use como sinal de gênero, não como prova.
+ modelos; use como sinal de gênero, não como prova.
 5. **CV e burstiness são escalas diferentes** com nomes parecidos: reporte as
-   duas, nunca uma no lugar da outra.
+ duas, nunca uma no lugar da outra.
 
 ## Antes/depois por registro
 
-**R1 (LinkedIn)** — IA: "É fundamental mergulhar nas nuances da governança de
+**R1 (LinkedIn)**, IA: "É fundamental mergulhar nas nuances da governança de
 dados para alavancar resultados sustentáveis." Humano: "A gente passou seis
 meses preso no comitê porque ninguém sabia quem era o dono da tabela de
 clientes."
 
-**R3 (WhatsApp)** — IA: "Prezados, informamos que o deploy sofrerá um atraso em
+**R3 (WhatsApp)**, IA: "Prezados, informamos que o deploy sofrerá um atraso em
 razão de instabilidades técnicas." Humano: "galera, o deploy atrasou. o build
 quebrou na migração e o diego tá olhando. aviso quando subir"
 
-**R0 (comunicado)** — IA: "Viemos por meio deste comunicar a implementação de
+**R0 (comunicado)**, IA: "Viemos por meio deste comunicar a implementação de
 novas diretrizes." Humano: "A partir de 1º de abril, a escala de plantão passa a
 ser quinzenal. O calendário está no Notion."
 
-**R2 (fórum)** — IA: "A adoção de Kubernetes mostra-se desaconselhável para
+**R2 (fórum)**, IA: "A adoção de Kubernetes mostra-se desaconselhável para
 projetos de pequeno porte." Humano: "pra três serviços e um banco, não. você
 não tem problema de escala, tem problema de deploy manual."
 

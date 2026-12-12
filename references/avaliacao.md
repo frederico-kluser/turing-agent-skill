@@ -1,4 +1,4 @@
-# Avaliação — protocolo e resultados
+# Avaliação, protocolo e resultados
 
 Medir "soa humano" é medir uma distribuição, não um ponto. Este documento fixa
 o protocolo mínimo para que duas versões do prompt possam ser comparadas sem
@@ -20,22 +20,22 @@ Rubrica de 6 critérios usada no benchmark (vira uma pergunta `noul` por item):
 2. ritmo variado (curtas e longas; nenhum parágrafo uniforme);
 3. detalhe concreto em vez de generalidade;
 4. sem clichês de IA (abertura panorâmica, "é importante notar", trio de
-   adjetivos, paralelismo negativo, gerúndio decorativo, fecho moral);
+ adjetivos, paralelismo negativo, gerúndio decorativo, fecho moral);
 5. voz de pessoa específica (posição, hesitação, imperfeição controlada);
 6. tamanho na faixa pedida.
 
 ## Desenho mínimo
 
 - **Cenários pinados**: os mesmos em todas as versões; 10 a 20, cobrindo
-  gêneros e registros diferentes. Cenário que todo mundo acerta não ranqueia.
+ gêneros e registros diferentes. Cenário que todo mundo acerta não ranqueia.
 - **Referência humana** por cenário: ancora o juiz e permite detectar texto
-  genérico.
+ genérico.
 - **Condição constante**: mesma temperatura, mesmos modelos por papel, mesmo
-  juiz. Trocar o juiz no meio invalida a comparação.
+ juiz. Trocar o juiz no meio invalida a comparação.
 - **Repetições**: uma run por versão é ruído; duas ou três reduzem. O ganho
-  mínimo detectável com 10 cenários é ~5 p.p.; com 20, ~3 p.p.
+ mínimo detectável com 10 cenários é ~5 p.p.; com 20, ~3 p.p.
 - **Holdout**: o prompt-builder exige ≥20 cenários para holdout estatístico.
-  Abaixo disso, a validação é "confirmação fraca" e deve ser declarada.
+ Abaixo disso, a validação é "confirmação fraca" e deve ser declarada.
 
 ## Regra de parada
 
@@ -44,7 +44,7 @@ Continuar evoluindo enquanto o ganho for **≥1 p.p. com confiança**. Na práti
 1. Calcule o delta pareado por cenário entre a versão nova e a anterior.
 2. Faça bootstrap (10.000 reamostragens) do delta médio.
 3. Se o IC95% do delta inclui zero, ou se o ganho é <1 p.p., **pare**: é
-   platô. Não promova por empate técnico.
+ platô. Não promova por empate técnico.
 
 ## Resultado desta skill
 
@@ -88,9 +88,29 @@ python benchmark/consolidar_metricas.py
 ## Limitações
 
 - O juiz é um LLM: rubrica reduz viés, não elimina. Autopreferência e
-  verbosidade continuam possíveis.
+ verbosidade continuam possíveis.
 - Detector automático não é verdade: use como sinal, nunca como prova.
 - Texto com menos de 200 palavras tem ruído alto em métricas de ritmo; no
-  `short`, use contraste mínimo em vez de CV.
+ `short`, use contraste mínimo em vez de CV.
 - Uma skill não "garante" que o texto passará por um detector comercial; ela
-  garante que o texto tem as propriedades estruturais que humanos produzem.
+ garante que o texto tem as propriedades estruturais que humanos produzem.
+
+
+## O juiz LLM não basta (medido em 2026-12-12)
+
+No cenário de e-mail técnico, o juiz JEV deu **97,5% de humanidade** a três
+textos: o original com 4 travessões, o corrigido sem nenhum e uma versão
+gerada. Ele não distingue. Para este domínio, a régua primária é
+determinística:
+
+| Verificação | Como | Bloqueia |
+| --- | --- | --- |
+| travessão | contar U+2014/U+2013 | sim |
+| idioma | stopwords PT vs EN | sim |
+| bullets | linhas `- `, `* `, `1. ` | sim em e-mail |
+| rótulos | `^[A-Z][A-Za-z ]{1,24}:` | mais de 1 |
+| faixa | ±10% do brief | sim |
+| entidades | números/URLs do y0 no y1 | sim |
+
+O JEV continua útil para medir voz e concretude em texto geral; para
+conformidade de gênero e formato, quem decide é o portão.

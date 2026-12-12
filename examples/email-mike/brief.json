@@ -1,0 +1,39 @@
+{
+  "texto_id": "email-mike-2026-12-11",
+  "lang": "en",
+  "genre": "email-resposta",
+  "register": "R1",
+  "length": "short",
+  "palavras_min": 180,
+  "palavras_max": 320,
+  "perguntas": [
+    "Confidence: o formato do valor de confiança (probabilidade crua do topo) está ok?",
+    "Docs PR: pode mandar o texto e o exemplo price_tier?",
+    "Limits: choice 2-26 e score 2-11 do Chromium valem, ou backend compacto limita a 16?",
+    "Forma das medições independentes: existe um formato preferido?"
+  ],
+  "decisoes_esperadas": [
+    "confirmar ou ajustar o formato de confidence",
+    "aceitar o PR de docs",
+    "registrar limits no issue #5",
+    "declarar o formato de medição independente"
+  ],
+  "correcoes": [
+    "1.7e-5 é Chromium em GPU de desktop, não iOS",
+    "Safari 26.6.3 no iPhone: Δp 8.47e-6, top-1 156/156, p50/p95 205/897 ms, 269.5 MB de GPU, 3/3 sessões",
+    "Brave WebKit 26.7.3: mesma paridade, 205/897 ms na segunda execução e 211/938 na primeira, 3/3"
+  ],
+  "entidades": [
+    "1.7e-5", "8.47e-6", "156/156", "205/897", "211/938", "269.5", "644", "26.6.3", "26.7.3",
+    "https://github.com/frederico-kluser/som-webcore/blob/main/docs/reports/iphone-2026-12-11.md"
+  ],
+  "fatos_ancora": [
+    "Safari 26.6.3, iPhone, mesmo corpus e mesmo oracle",
+    "Brave WebKit 26.7.3, duas execuções",
+    "macOS 198/757 ms",
+    "644 MB de pesos F16, 269.5 MB de GPU viva, destroy() libera tudo",
+    "iOS não expõe memória de GPU à página"
+  ],
+  "publico": "Mike, colega de especificação WebGPU/ChromeStatus",
+  "objetivo": "responder às perguntas, corrigir o mal-entendido sobre iOS e propor formato de medição"
+}

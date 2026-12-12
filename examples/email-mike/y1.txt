@@ -1,0 +1,17 @@
+Hi Mike,
+
+The confidence value already returns the raw top probability, so nothing changes here. I can send the docs PR for the text and the price_tier example. On limits, I assumed Chromium's (choice 2-26, score 2-11); if a compact backend caps at 16, a page authors 20 options and only finds out in create(). That goes in #5.
+
+On the iOS point, I think you read my last mail as parity measured on iOS. It wasn't. The 1.7e-5 is Chromium on a desktop GPU. On the iPhone, same corpus and same oracle:
+
+Safari 26.6.3: Δp 8.47e-6, top-1 156/156, p50/p95 205/897 ms, 269.5 MB of GPU, 3/3 sessions, no failures.
+Brave, WebKit 26.7.3: same parity, 205/897 ms on the second run (211/938 on the first), 3/3.
+The roughly 4× gap between p50 and p95 is what I'd look at. It shows on macOS too (198/757). My bet: the engine's pacing. I wait for the queue every two command buffers, because longer queues seem to hang WebKit. On memory, 644 MB of F16 weights land at 269.5 MB of live GPU with the table off it, and destroy() returns all of it. iOS pages can't see GPU memory. That ledger is the only number I can publish.
+
+The report and raw JSON are at https://github.com/frederico-kluser/som-webcore/blob/main/docs/reports/iphone-2026-12-11.md
+
+Safari ran with the bench page's no-gesture mode, so the download prompt is waived; nothing else changed.
+
+I will open three issues next: mobile, limits in #5, the confidence text. One note before they land. I'll put independent measurements in the shared benchmark shape, unless you want a different one. ChromeStatus mentions shared benchmarks; I'd rather fit one than invent a fourth.
+
+Frederico

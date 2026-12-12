@@ -1,0 +1,11 @@
+Hi Mike.
+
+My confidence value is the raw top probability, matching our standard pipeline. Desktop Chromium was 1.7e-5 in that run, not iOS parity as you read before. Here are the exact iPhone numbers from Safari 26.6.3 (delta p 8.47e-6, top-1 156/156, p50/p95 205/897 ms, 269.5 MB GPU, 3/3 sessions) and Brave on WebKit 26.7.3 (same parity, 205/897 ms second run, 211/938 first, 3/3). macOS shows 198/757 ms. 
+
+Yes, I can send the docs PR for the text and the price_tier example today. You can check https://github.com/frederico-kluser/som-webcore/blob/main/docs/reports/iphone-2026-12-11.md for the full dump. 
+
+For limits, assume choice 2 to 26 and score 2 to 11. A compact backend may cap at 16, which would only fail in create(). 644 MB of F16 weights use 269.5 MB of live GPU, and destroy() returns all of it. Remember that iOS pages cannot see GPU memory directly. 
+
+Which shape do you want for independent measurements? I will push the PR once you confirm.
+
+Frederico

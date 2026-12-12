@@ -32,12 +32,14 @@ def main() -> None:
     ap.add_argument("--technique", default="constraints")
     ap.add_argument("--out", required=True)
     ap.add_argument("--stages", type=int, default=10)
+    ap.add_argument("--scenarios", default="", help="arquivo de cenários (default: evals/cenarios-benchmark.json)")
     ap.add_argument("--iterations", type=int, default=1)
     ap.add_argument("--mode", default="variation", choices=["variation", "training"])
     args = ap.parse_args()
 
     prompt_text = Path(args.prompt).read_text(encoding="utf-8").strip()
-    scenarios = json.loads(SCENARIOS.read_text(encoding="utf-8"))
+    src = Path(args.scenarios) if args.scenarios else SCENARIOS
+    scenarios = json.loads(src.read_text(encoding="utf-8"))
     pinned = []
     for s in scenarios[: args.stages]:
         pinned.append({

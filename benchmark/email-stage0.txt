@@ -1,0 +1,9 @@
+Mike, meu foco na última mensagem era o Chromium de desktop rodando a 1,7e-5 de delta, e não o iOS. O meu valor de confiança corresponde exatamente à probabilidade bruta da primeira escolha. O teste no Safari 26.6.3 marcou p50 de 205 milissegundos e p95 de 897 milissegundos. No Brave sobre WebKit 26.7.3, a primeira execução cravou 211 milissegundos e a segunda estabilizou em 205. O delta de precisão ficou em 8,47e-6, com 156 acertos em 156 testes nas 3 sessões. O macOS registrou 198 para a mediana e 757 para o percentil 95.
+
+Posso enviar o pull request para a documentação do texto e o exemplo de price_tier ainda hoje. O carregamento de 644 megabytes em pesos F16 ocupou 269,5 megabytes de memória de vídeo real, e o método destroy devolveu cada byte para o sistema. O ecossistema do iOS impede que as abas leiam o consumo da GPU. O relatório completo está em https://github.com/frederico-kluser/som-webcore/blob/main/docs/reports/iphone-2026-12-11.md para conferência dos dados brutos.
+
+Os limites para o parâmetro choice devem ficar entre 2 e 26, enquanto score assume de 2 a 11. Um backend compacto pode impor o teto de 16, gerando falha apenas na criação do buffer. Qual formato de matriz você prefere para as medições independentes?
+
+Vou fechar a revisão do PR até a hora do almoço e sigo no aguardo da sua posição.
+
+Frederico

@@ -4,9 +4,9 @@
 
 | Modo | Faixa | Alvo | Banda ±10% | Tokens aprox. (1,55/pal.) |
 | --- | --- | --- | --- | --- |
-| short | 40–140 palavras | 90 | 81–99 | 62–217 |
-| medium | 220–550 | 380 | 342–418 | 341–852 |
-| long | 800–2.200 | 1.400 | 1.260–1.540 | 1.240–3.410 |
+| short | 40-140 palavras | 90 | 81-99 | 62-217 |
+| medium | 220-550 | 380 | 342-418 | 341-852 |
+| long | 800-2.200 | 1.400 | 1.260-1.540 | 1.240-3.410 |
 
 O alvo não é sugestão: é o eixo do julgamento. Texto 30% abaixo entrega menos
 do que foi pedido; 30% acima é verbosidade. Se o pedido fixar faixa própria,
@@ -26,11 +26,11 @@ python scripts/orcamento.py --mode medium --secoes 4 --rascunho rascunho.md
 Regras de execução:
 
 1. `short` dispensa plano escrito: decida o alvo e escreva.
-2. `medium` tem 1 bloco de plano: tese, 3–5 pontos, orçamento.
+2. `medium` tem 1 bloco de plano: tese, 3-5 pontos, orçamento.
 3. `long` exige orçamento por seção e um **claim ledger**: para cada seção,
-   os fatos que ela precisa sustentar. Nenhuma seção resume a anterior.
+ os fatos que ela precisa sustentar. Nenhuma seção resume a anterior.
 4. No `long`, cada seção é escrita uma vez, com voz consistente; não reescreva
-   a seção inteira depois.
+ a seção inteira depois.
 5. Desvio >10% → ajuste antes de auditar. Depois de auditar, não infle.
 
 ## Vieses de extensão
@@ -42,7 +42,7 @@ antídoto é estrutural: alvo explícito, corte de preâmbulo e fecho no concret
 
 ## Modo long
 
-- Divida em 8–18 parágrafos com sub-orçamentos.
+- Divida em 8-18 parágrafos com sub-orçamentos.
 - Cada seção tem um fato âncora próprio; não repita o mesmo dado.
 - Mantenha a mesma voz do começo ao fim (uma pessoa, um humor, uma posição).
 - Proibido: "como vimos", "conforme dito anteriormente", resumo de seção.
@@ -55,11 +55,11 @@ Só o editor escreve. As lentes leem e apontam. A edição é cirúrgica:
 1. Ordenar achados por severidade.
 2. Substituir apenas o trecho flagrado, com o menor delta possível.
 3. Preservar 100% dos fatos âncora (números, valores, datas, nomes, siglas,
-   URLs, citações).
+ URLs, citações).
 4. Não introduzir clichê, moral ou informação nova.
 5. Rodar o linter com `--baseline y0` para detectar deriva de entidades.
 6. Teto de 1 ciclo (2 em falha crítica). Depois disso, entregue a melhor
-   versão.
+ versão.
 
 ## Portão triplo
 
@@ -75,12 +75,12 @@ rollback preserva o que já estava bom.
 ## Por que não reescrever tudo
 
 - Cada reescrita por IA deixa uma segunda assinatura estilométrica (entropia
-  cai, densidade lexical sobe).
+ cai, densidade lexical sobe).
 - Cadeia sequencial de revisões corrompe trechos corretos, ignora feedback e
-  introduz erros novos; a quinta edição in-place supera a nona em loop
-  multi-turno.
+ introduz erros novos; a quinta edição in-place supera a nona em loop
+ multi-turno.
 - Over-editing achata a prosa: o auditor pode votar `[manter]`, e isso é um
-  resultado legítimo.
+ resultado legítimo.
 
 ## Critérios de parada (numéricos)
 

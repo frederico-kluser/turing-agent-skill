@@ -182,3 +182,41 @@ python benchmark/consolidar_metricas.py
 - `references/prompt-core-v*.md` — cada versão do prompt (o campeão também em
   `assets/prompt-core.md`).
 - `evals/cenarios-benchmark.json` — os 10 cenários com referência humana.
+
+## Rodada 2 (2026-12-12): e-mail técnico e régua determinística
+
+O caso que falhou: resposta ao Mike (inglês, 180 a 320 palavras) saiu com 4
+travessões, bullets, cadeia de rótulos e resposta em português. O juiz JEV deu
+97,5% de humanidade ao texto original e ao corrigido, ou seja, **não distingue**.
+A régua primária passou a ser determinística (travessão, idioma, bullets,
+rótulos, faixa de palavras).
+
+| Versão | Idioma | Travessão | Bullets | Rótulos | Faixa | Conformidade |
+| --- | --- | --- | --- | --- | --- | ---: |
+| v11 | PT (errado) | 0 | 5 | 0 | fora | 0/2 |
+| v12 | PT (errado) | 0 | 0 | 0 | fora | 0/2 |
+| v13 | PT (errado) | 0 | 0 | 0 | fora | 0/2 |
+| v14 | EN correto | 0 | 0 | 0 | fora | 0/2 |
+| **v15** | **correto** | **0** | **0** | **0** | 1 de 2 | **1/2 (50%)** |
+
+O v15 acerta idioma, travessão, bullets, rótulos e tamanho no cenário em
+inglês; falta o cenário em português, que sai com 139 palavras (mínimo 170).
+
+### Pipeline multiagente no caso real
+
+`examples/email-mike/`: 6 auditores, 31 achados, 10 verificadores (2 por
+aspecto com alta), 3 desempates, 3 corretores, 13 patches. Resultado: `y1.txt`
+com 277 palavras, zero travessão, sem bullets, sem cadeia de rótulos, fatos
+preservados. O portão `validar_entrega.py` bloqueou 4 vezes (ledger incompleto,
+achado alto empatado, rótulos, entidades) e liberou só depois de tudo fechado.
+
+| | Original | y1 corrigido |
+| --- | ---: | ---: |
+| Travessões | 4 | 0 |
+| Bullets | 0 | 0 |
+| Rótulos em cadeia | 5 | 0 |
+| Palavras | 264 | 277 |
+| Portão | bloqueado | liberado |
+| JEV "humanidade" | 97,5% | 97,5% (não distingue) |
+
+

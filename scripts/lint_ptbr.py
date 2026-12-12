@@ -50,7 +50,7 @@ TH = {
     "tau_deg": 0.5,                     # [MATERIAL §5] tolerância do G_surf
     "commas_per_100w_max": 6.0,         # [COMPLETADO] (amostras: IA 9.01 vs 2.8-3.05)
     "transitions_per_100w_max": 2.0,    # [COMPLETADO]
-    "em_dash_max": 1,                   # [COMPLETADO] (humanos PT-BR: 0 travessões)
+    "em_dash_max": 0,                   # regra dura: ZERO travessão (—) e meia-risca (–)
     "decorative_markup_max": 3,         # [COMPLETADO] negrito + bullets
     "paragraph_cv_min": 0.15,           # [COMPLETADO] evita blocos simétricos
 }
@@ -566,8 +566,8 @@ def build_report(raw: str, mode: str, register: str, loose: bool,
     # --- Formatação --------------------------------------------------------
     if punct["travessoes"] > TH["em_dash_max"]:
         findings.append(finding(
-            "EM_DASH", f"{punct['travessoes']} travessões",
-            "media", "Trocar travessão duplo por vírgula, parêntese ou ponto.",
+            "EM_DASH", f"{punct['travessoes']} travessão(ões) — proibido: use vírgula, parêntese ou ponto",
+            "alta", "Reescrever a frase sem travessão: vírgula, parêntese, dois-pontos ou ponto.",
             "travessoes", float(punct["travessoes"])))
     if bold + bullets + numbered >= TH["decorative_markup_max"]:
         findings.append(finding(

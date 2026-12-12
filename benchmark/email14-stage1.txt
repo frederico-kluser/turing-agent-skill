@@ -1,0 +1,7 @@
+Marina, o prazo de 15 de março não continua o mesmo porque precisamos de mais duas semanas para ajustar o cenário de banco lento que falhou nos testes em homologação. 
+
+O orçamento extra de R$ 12 mil é aprovado pela diretora Carla. O link do painel de incidentes é https://status.exemplo.com/incidentes.
+
+Você entendeu que o procedimento de rollback já foi testado em produção, mas isso ainda não aconteceu. Nós testamos o rollback apenas em homologação, onde obtivemos sucesso em 3 dos 4 cenários planejados para esta etapa. Falta concluir a correção da lentidão do banco de dados para validarmos o último cenário e termos segurança na execução.
+
+Eu sigo ajustando o script de banco hoje para recuperarmos o tempo perdido na homologação. Vou atualizar o cronograma com a nova data estimada até amanhã à tarde.
