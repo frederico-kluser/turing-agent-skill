@@ -121,3 +121,13 @@ python scripts/orcamento.py --mode medium --secoes 4 --rascunho texto.txt
 - 10 cenários: IC largo; só efeitos grandes são conclusivos.
 - O juiz LLM tem viés de estilo (prefere frases curtas) e não mede burstiness.
 - Sem holdout estatístico (o prompt-builder exige ≥20 cenários).
+
+
+## 8. Caso PT: e-mail da Marina (2026-12-12)
+
+- 6 auditores, 22 achados; 9 verificadores; 1 desempate de alta; 3 corretores;
+  7 patches de conteúdo e 2 de formato.
+- Portão bloqueou uma vez (alta empatada + entidade do brief na grafia errada)
+  e liberou depois: `153 palavras · travessões: 0`.
+- O linter PT-BR no `y1` só aponta `SIZE_OUT_OF_BAND` porque a banda genérica
+  do modo `short` é 90 palavras; a faixa do cenário é 120-190.

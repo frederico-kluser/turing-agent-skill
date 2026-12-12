@@ -39,9 +39,83 @@
           "sugestao": "fechar retomando prazo e aprovação pendente, não o relatório interno"
         }
       ],
-      "veredictos": [],
-      "patches": [],
-      "status": "aberto"
+      "veredictos": [
+        {
+          "achado_id": "P-A1-1",
+          "veredito": "confirma",
+          "verificador": "ptv-a1-1",
+          "evidencia": "prazo sem a condição exigida",
+          "confianca": 0.9
+        },
+        {
+          "achado_id": "P-A1-1",
+          "veredito": "confirma",
+          "verificador": "ptv-a1-2",
+          "evidencia": "sem condição nem alternativa",
+          "confianca": 0.9
+        },
+        {
+          "achado_id": "P-A1-2",
+          "veredito": "confirma",
+          "verificador": "ptv-a1-1",
+          "evidencia": "repetição de bloco já dito",
+          "confianca": 0.86
+        },
+        {
+          "achado_id": "P-A1-2",
+          "veredito": "confirma",
+          "verificador": "ptv-a1-2",
+          "evidencia": "corte não remove âncora",
+          "confianca": 0.84
+        },
+        {
+          "achado_id": "P-A1-3",
+          "veredito": "refuta",
+          "verificador": "ptv-a1-1",
+          "evidencia": "data de conclusão não existe no brief",
+          "confianca": 0.75
+        },
+        {
+          "achado_id": "P-A1-3",
+          "veredito": "refuta",
+          "verificador": "ptv-a1-2",
+          "evidencia": "a decisão já está explícita",
+          "confianca": 0.7
+        },
+        {
+          "achado_id": "P-A1-4",
+          "veredito": "confirma",
+          "verificador": "ptv-a1-1",
+          "evidencia": "fecho não retoma prazo/aprovação",
+          "confianca": 0.7
+        },
+        {
+          "achado_id": "P-A1-4",
+          "veredito": "confirma",
+          "verificador": "ptv-a1-2",
+          "evidencia": "fecha no relatório interno",
+          "confianca": 0.72
+        }
+      ],
+      "patches": [
+        {
+          "achado_id": "P-A1-1",
+          "aplicado": true,
+          "trecho_novo": "condição da Carla e 29 de março (aplicado via P-A2-1)",
+          "nota": "duplicado de P-A2-1"
+        },
+        {
+          "achado_id": "P-A1-2",
+          "aplicado": true,
+          "trecho_novo": "frase repetida removida"
+        },
+        {
+          "achado_id": "P-A1-4",
+          "aplicado": true,
+          "trecho_novo": "Na sexta eu trago a resposta da Carla. O prazo de 15 de março só se mantém com a aprovação dela."
+        }
+      ],
+      "status": "fechado"
     },
     "A2": {
       "auditor": {
@@ -78,9 +152,77 @@
           "sugestao": "dar a data absoluta correspondente"
         }
       ],
-      "veredictos": [],
-      "patches": [],
-      "status": "aberto"
+      "veredictos": [
+        {
+          "achado_id": "P-A2-1",
+          "veredito": "confirma",
+          "verificador": "ptv-a2-1",
+          "evidencia": "aritmética do brief conflita",
+          "confianca": 0.9
+        },
+        {
+          "achado_id": "P-A2-1",
+          "veredito": "confirma",
+          "verificador": "ptv-a2-2",
+          "evidencia": "datas em conflito aparente",
+          "confianca": 0.76
+        },
+        {
+          "achado_id": "P-A2-2",
+          "veredito": "confirma",
+          "verificador": "ptv-a2-1",
+          "evidencia": "'é aprovado' dá aval pendente como fato",
+          "confianca": 0.8
+        },
+        {
+          "achado_id": "P-A2-2",
+          "veredito": "confirma",
+          "verificador": "ptv-a2-2",
+          "evidencia": "suprime a pendência",
+          "confianca": 0.86
+        },
+        {
+          "achado_id": "P-A2-3",
+          "veredito": "confirma",
+          "verificador": "ptv-a2-1",
+          "evidencia": "converte estimativa em necessidade causal",
+          "confianca": 0.78
+        },
+        {
+          "achado_id": "P-A2-3",
+          "veredito": "refuta",
+          "verificador": "ptv-a2-2",
+          "evidencia": "o nexo já é fato do brief",
+          "confianca": 0.66
+        },
+        {
+          "achado_id": "P-A2-4",
+          "veredito": "refuta",
+          "verificador": "ptv-a2-1",
+          "evidencia": "imprecisão de fecho, não erro factual",
+          "confianca": 0.66
+        },
+        {
+          "achado_id": "P-A2-4",
+          "veredito": "refuta",
+          "verificador": "ptv-a2-2",
+          "evidencia": "brief não fixa data absoluta",
+          "confianca": 0.72
+        }
+      ],
+      "patches": [
+        {
+          "achado_id": "P-A2-1",
+          "aplicado": true,
+          "trecho_novo": "prazo condicionado à aprovação da Carla até sexta; senão 29 de março"
+        },
+        {
+          "achado_id": "P-A2-2",
+          "aplicado": true,
+          "trecho_novo": "O orçamento extra de 12 mil reais ainda não foi aprovado: a decisão é da diretora Carla."
+        }
+      ],
+      "status": "fechado"
     },
     "A3": {
       "auditor": {
@@ -131,9 +273,101 @@
           "sugestao": "fechar com a ação da Marina até sexta"
         }
       ],
-      "veredictos": [],
+      "veredictos": [
+        {
+          "achado_id": "P-A3-1",
+          "veredito": "refuta",
+          "verificador": "ptv-a3-1",
+          "evidencia": "abertura impessoal compatível com R1",
+          "confianca": 0.66
+        },
+        {
+          "achado_id": "P-A3-1",
+          "veredito": "confirma",
+          "verificador": "ptv-a3-2",
+          "evidencia": "boletim impessoal sem marca de quem escreve",
+          "confianca": 0.72
+        },
+        {
+          "achado_id": "P-A3-2",
+          "veredito": "refuta",
+          "verificador": "ptv-a3-1",
+          "evidencia": "passiva neutra; problema é factual",
+          "confianca": 0.72
+        },
+        {
+          "achado_id": "P-A3-2",
+          "veredito": "refuta",
+          "verificador": "ptv-a3-2",
+          "evidencia": "defeito factual coberto por A2",
+          "confianca": 0.62
+        },
+        {
+          "achado_id": "P-A3-3",
+          "veredito": "refuta",
+          "verificador": "ptv-a3-1",
+          "evidencia": "registro compatível; reparo de estilo",
+          "confianca": 0.68
+        },
+        {
+          "achado_id": "P-A3-3",
+          "veredito": "refuta",
+          "verificador": "ptv-a3-2",
+          "evidencia": "R1 correto; correção exigida pelo brief",
+          "confianca": 0.6
+        },
+        {
+          "achado_id": "P-A3-4",
+          "veredito": "refuta",
+          "verificador": "ptv-a3-1",
+          "evidencia": "posição já declarada",
+          "confianca": 0.6
+        },
+        {
+          "achado_id": "P-A3-4",
+          "veredito": "confirma",
+          "verificador": "ptv-a3-2",
+          "evidencia": "falta o limite e o risco aceito",
+          "confianca": 0.66
+        },
+        {
+          "achado_id": "P-A3-5",
+          "veredito": "refuta",
+          "verificador": "ptv-a3-1",
+          "evidencia": "brief não fornece reação; exigiria inventar",
+          "confianca": 0.7
+        },
+        {
+          "achado_id": "P-A3-5",
+          "veredito": "confirma",
+          "verificador": "ptv-a3-2",
+          "evidencia": "sem reação de quem escreve",
+          "confianca": 0.63
+        },
+        {
+          "achado_id": "P-A3-6",
+          "veredito": "refuta",
+          "verificador": "ptv-a3-1",
+          "evidencia": "fecho concreto",
+          "confianca": 0.7
+        },
+        {
+          "achado_id": "P-A3-6",
+          "veredito": "refuta",
+          "verificador": "ptv-a3-2",
+          "evidencia": "fecho diz o que faz e até quando",
+          "confianca": 0.7
+        },
+        {
+          "achado_id": "P-A3-1",
+          "veredito": "refuta",
+          "verificador": "ptv-a3-tie",
+          "evidencia": "a primeira frase é a resposta factual exigida; a voz aparece no resto do texto",
+          "confianca": 0.86
+        }
+      ],
       "patches": [],
-      "status": "aberto"
+      "status": "fechado"
     },
     "A4": {
       "auditor": {
@@ -184,19 +418,118 @@
           "sugestao": "afirmar o fato sem culpar"
         }
       ],
-      "veredictos": [],
-      "patches": [],
-      "status": "aberto"
+      "veredictos": [
+        {
+          "achado_id": "P-A4-1",
+          "veredito": "refuta",
+          "verificador": "ptv-a4-1",
+          "evidencia": "construção aspectual, não repetição",
+          "confianca": 0.62
+        },
+        {
+          "achado_id": "P-A4-2",
+          "veredito": "refuta",
+          "verificador": "ptv-a4-1",
+          "evidencia": "oração única com ação e ordem",
+          "confianca": 0.6
+        },
+        {
+          "achado_id": "P-A4-3",
+          "veredito": "confirma",
+          "verificador": "ptv-a4-1",
+          "evidencia": "justificativa genérica e não falseável",
+          "confianca": 0.84
+        },
+        {
+          "achado_id": "P-A4-4",
+          "veredito": "confirma",
+          "verificador": "ptv-a4-1",
+          "evidencia": "nominalização com cópula",
+          "confianca": 0.6
+        },
+        {
+          "achado_id": "P-A4-5",
+          "veredito": "refuta",
+          "verificador": "ptv-a4-1",
+          "evidencia": "perífrase progressiva com prazo",
+          "confianca": 0.8
+        },
+        {
+          "achado_id": "P-A4-6",
+          "veredito": "refuta",
+          "verificador": "ptv-a4-1",
+          "evidencia": "referência neutra; culpa é A3",
+          "confianca": 0.75
+        }
+      ],
+      "patches": [
+        {
+          "achado_id": "P-A4-3",
+          "aplicado": true,
+          "trecho_novo": "justificativa abstrata removida junto com a frase repetida (via P-A1-2)",
+          "nota": "duplicado de P-A1-2"
+        },
+        {
+          "achado_id": "P-A4-4",
+          "aplicado": true,
+          "trecho_novo": "Decidi focar"
+        }
+      ],
+      "status": "fechado"
     },
     "A5": {
       "auditor": {
         "agente": "auditor-lingua",
         "modelo": "subagent:pt-a5"
       },
-      "achados": [],
-      "veredictos": [],
+      "achados": [
+        {
+          "id": "P-A5-1",
+          "trecho": "e precisa de mais duas semanas",
+          "categoria": "ambiguidade",
+          "severidade": "media",
+          "sugestao": "acrescentar 'de ajuste'"
+        },
+        {
+          "id": "P-A5-2",
+          "trecho": "no ambiente de homologação com a equipe",
+          "categoria": "ambiguidade",
+          "severidade": "media",
+          "sugestao": "mover 'com a equipe' para depois de 'focar'"
+        },
+        {
+          "id": "P-A5-3",
+          "trecho": "https://status.exemplo.com/incidentes.",
+          "categoria": "pontuacao",
+          "severidade": "baixa",
+          "sugestao": "isolar o link para o ponto final não ser lido como parte da URL"
+        }
+      ],
+      "veredictos": [
+        {
+          "achado_id": "P-A5-1",
+          "veredito": "refuta",
+          "verificador": "ptv-a5-1",
+          "evidencia": "sujeito explícito; construção idiomática",
+          "confianca": 0.72
+        },
+        {
+          "achado_id": "P-A5-2",
+          "veredito": "refuta",
+          "verificador": "ptv-a5-1",
+          "evidencia": "adjunto comitativo sem ambiguidade",
+          "confianca": 0.7
+        },
+        {
+          "achado_id": "P-A5-3",
+          "veredito": "refuta",
+          "verificador": "ptv-a5-1",
+          "evidencia": "ponto final da frase; URL intacta",
+          "confianca": 0.74
+        }
+      ],
       "patches": [],
-      "status": "aberto"
+      "status": "fechado"
     },
     "A6": {
       "auditor": {
@@ -219,13 +552,40 @@
           "sugestao": "acrescentar 'Abraço, [nome]'"
         }
       ],
-      "veredictos": [],
+      "veredictos": [
+        {
+          "achado_id": "P-A6-1",
+          "veredito": "refuta",
+          "verificador": "ptv-a6-1",
+          "evidencia": "brief não fixa saudação",
+          "confianca": 0.82
+        },
+        {
+          "achado_id": "P-A6-2",
+          "veredito": "refuta",
+          "verificador": "ptv-a6-1",
+          "evidencia": "A6 não cobre assinatura",
+          "confianca": 0.9
+        }
+      ],
       "patches": [],
-      "status": "aberto"
+      "status": "fechado"
     }
   },
   "checks": {
     "travessoes": 0,
-    "entidades_preservadas": true
+    "entidades_preservadas": true,
+    "patches_portao": [
+      {
+        "id": "G1",
+        "regra": "vocativo",
+        "aplicado": true
+      },
+      {
+        "id": "G2",
+        "regra": "assinatura",
+        "aplicado": true
+      }
+    ]
   }
 }

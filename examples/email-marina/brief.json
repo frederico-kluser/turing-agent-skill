@@ -28,8 +28,14 @@
     "painel: https://status.exemplo.com/incidentes"
   ],
   "entidades": [
-    "15 de março", "12 mil", "Carla", "https://status.exemplo.com/incidentes",
-    "3 dos 4", "duas semanas", "29 de março", "sexta"
+    "15 de março",
+    "12 mil",
+    "Carla",
+    "https://status.exemplo.com/incidentes",
+    "três dos quatro",
+    "duas semanas",
+    "29 de março",
+    "sexta"
   ],
   "publico": "Marina, gerente de operações",
   "objetivo": "responder às três perguntas, corrigir o mal-entendido sobre o rollback e fechar o próximo passo"
